@@ -80,6 +80,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- NZ vs Australia Salary Calculator (Free Tools) -->
+  <url>
+    <loc>https://websol.nz/nz-vs-australia-salary-calculator</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Web Development Projects -->
   <url>
     <loc>https://websol.nz/web-development-projects</loc>
