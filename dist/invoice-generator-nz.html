@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice Generator NZ — Free GST Tax Invoice Maker</title>
+<meta name="description" content="Create a free NZ GST tax invoice in your browser: add items, 15% GST worked out instantly, live preview, IRD $200/$1,000 checks, print or save as PDF. No sign-up, nothing uploaded.">
+<meta name="theme-color" content="#0B132B">
+<link rel="canonical" href="https://websol.nz/invoice-generator-nz">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_NZ">
+<meta property="og:site_name" content="Websol Digital Solutions">
+<meta property="og:title" content="Invoice Generator NZ — Free GST Tax Invoice Maker">
+<meta property="og:description" content="Fill in your business, client and items. GST at 15% is calculated instantly, the invoice previews live, and you print or save it as a PDF. No account, no watermark.">
+<meta property="og:url" content="https://websol.nz/invoice-generator-nz">
+<meta property="og:image" content="https://websol.nz/assets/images/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Invoice Generator NZ (Free GST Invoice Maker)">
+<meta name="twitter:description" content="Make an NZ tax invoice with 15% GST, live preview and IRD $200/$1,000 requirement checks — checked 24 December 2026. Nothing you type is sent anywhere.">
+<meta name="twitter:image" content="https://websol.nz/assets/images/logo.png">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="shortcut icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://websol.nz/invoice-generator-nz#app","name":"Invoice Generator NZ","url":"https://websol.nz/invoice-generator-nz","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"en-NZ","dateModified":"2026-12-24","offers":{"@type":"Offer","price":"0","priceCurrency":"NZD"},"description":"Free New Zealand invoice generator: create a GST tax invoice with items, quantities and rates, 15% GST calculated instantly, live preview, IRD taxable supply information checks for the $200 and $1,000 bands, and print or PDF via the browser. No data is sent anywhere."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://websol.nz/"},{"@type":"ListItem","position":2,"name":"Invoice Generator NZ","item":"https://websol.nz/invoice-generator-nz"}]},{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What must be on a tax invoice in NZ?","acceptedAnswer":{"@type":"Answer","text":"Since 1 April 2023 Inland Revenue calls this taxable supply information. Every sale needs your name or trade name, the date, a description of what you supplied and the amount. Over $200 including GST, add your GST number and show the GST clearly — the GST-exclusive amount, the GST and the total, or the total with a statement that GST is included. Over $1,000 to a GST-registered buyer, add the buyer's name and one identifier such as their address, phone, email, trading name, NZBN or website. Rules checked against IRD on 24 December 2026."}},
+{"@type":"Question","name":"Can I issue a tax invoice if I am not GST registered?","acceptedAnswer":{"@type":"Answer","text":"No. If you are not GST registered you must not charge GST and should not call the document a tax invoice — it is simply an invoice. Switch GST registered to No in this generator and the title and GST line disappear automatically. Registration becomes compulsory once your turnover reaches $60,000 in the last 12 months or is expected to in the next 12 months."}},
+{"@type":"Question","name":"How is GST worked out on an invoice?","acceptedAnswer":{"@type":"Answer","text":"GST in New Zealand is 15%. On GST-exclusive prices, multiply the subtotal by 0.15 and add it: $1,090.00 plus $163.50 GST gives a $1,253.50 total. If your prices already include GST, the GST inside the total is 3/23 of it — a $1,150.00 GST-inclusive total contains $150.00 GST. This generator supports both ways of entering prices."}},
+{"@type":"Question","name":"Do I have to give a tax invoice for sales of $200 or less?","acceptedAnswer":{"@type":"Answer","text":"For sales of $200 or less including GST, you do not have to provide taxable supply information to the buyer, but both of you must still keep your own records: seller name, date, description and amount. For sales over $200, a GST-registered buyer can request the information and you must provide it within 28 days, or by another date you both agree."}},
+{"@type":"Question","name":"Is this invoice generator really free, and where does my data go?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free with no sign-up and no watermark, and you can make as many invoices as you like. Everything runs in your browser: your business details, client details and bank account are not sent to Websol or stored anywhere. Closing or refreshing the page clears the form, so print or save the PDF before you leave."}},
+{"@type":"Question","name":"How do I save the invoice as a PDF?","acceptedAnswer":{"@type":"Answer","text":"Press Print / Save as PDF, then choose Save as PDF (or Microsoft Print to PDF) as the destination in your browser's print window. Only the invoice itself prints — the form and this page's text are hidden automatically. The same button prints a paper copy if you prefer."}},
+{"@type":"Question","name":"How long do I need to keep invoices in NZ?","acceptedAnswer":{"@type":"Answer","text":"Keep business records, including copies of invoices you issue and receive, for 7 years. Inland Revenue requires records in English or te reo Maori unless it approves another language, and GST amounts must be shown in New Zealand dollars."}}]}]}
+</script>
+<style>
+.tool-wrap{max-width:1180px;margin:0 auto;padding:24px 16px 56px}
+.tool-hero{padding:28px 0 8px}
+.tool-hero h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:8px 0 12px}
+.tool-hero p{max-width:780px;font-size:17px;line-height:1.6}
+.breadcrumbs-wrap{font-size:14px;margin-top:18px}
+.inv-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:22px 0 36px;align-items:start}
+.panel{border:1px solid #d9e1ee;border-radius:18px;background:#fff;box-shadow:0 12px 34px rgba(11,19,43,.08);padding:24px}
+.panel h2{font-size:21px;margin:0 0 16px}
+.field{margin-bottom:15px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field small{display:block;color:#5b6b82;margin-top:5px;line-height:1.45}
+.field input,.field select,.field textarea{width:100%;box-sizing:border-box;padding:12px 13px;border:1.5px solid #c4d0e2;border-radius:10px;font-size:16px;background:#fff;font-family:inherit}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563eb}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.toggle{display:flex;gap:8px;flex-wrap:wrap}
+.toggle button{flex:1;padding:12px 8px;border:1.5px solid #c4d0e2;background:#f4f7fc;border-radius:10px;font-weight:700;cursor:pointer;font-size:15px}
+.toggle button[aria-pressed=true]{background:#2563eb;border-color:#2563eb;color:#fff}
+.item-row{display:grid;grid-template-columns:1fr 74px 104px 34px;gap:8px;margin-bottom:10px}
+.item-row input{width:100%;box-sizing:border-box;padding:11px 10px;border:1.5px solid #c4d0e2;border-radius:9px;font-size:15px;font-family:inherit}
+.item-head{display:grid;grid-template-columns:1fr 74px 104px 34px;gap:8px;font-size:13px;font-weight:700;color:#5b6b82;margin-bottom:6px}
+.del-btn{border:1.5px solid #f0c6c0;background:#fff5f4;color:#b42318;border-radius:9px;font-weight:800;cursor:pointer}
+.add-btn,.reset-btn{width:100%;padding:12px;border-radius:10px;border:1.5px dashed #94a9c9;background:#f4f7fc;font-weight:800;cursor:pointer;font-size:15px;margin:4px 0 14px}
+.reset-btn{border-style:solid;border-color:#c4d0e2;background:#fff}
+.print-btn{width:100%;padding:15px;border-radius:11px;border:0;background:#2563eb;color:#fff;font-weight:900;cursor:pointer;font-size:17px;margin-top:14px}
+.error{color:#b42318;font-weight:600;min-height:22px;margin:4px 0 10px;line-height:1.5}
+.check-box{margin-top:16px;border-radius:14px;padding:16px;font-size:15px;line-height:1.55;background:#0B132B;color:#fff}
+.check-box strong{display:block;margin-bottom:6px}
+.check-box ul{margin:6px 0 0;padding-left:20px}
+.check-box .warn{color:#fbbf24}
+.check-box .ok{color:#4ade80}
+.invoice{background:#fff;color:#14213d;border:1px solid #d9e1ee;border-radius:14px;padding:30px 28px;box-shadow:0 12px 34px rgba(11,19,43,.08)}
+.invoice .inv-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:3px solid #0B132B;padding-bottom:16px;margin-bottom:18px}
+.invoice .biz{font-size:24px;font-weight:900;line-height:1.2}
+.invoice .muted{color:#5b6b82;font-size:14px;line-height:1.55;white-space:pre-line}
+.invoice .inv-title{font-size:30px;font-weight:900;letter-spacing:1px;text-align:right}
+.invoice .inv-meta{text-align:right;font-size:14.5px;line-height:1.6}
+.invoice h3{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:#5b6b82;margin:0 0 6px}
+.invoice table{width:100%;border-collapse:collapse;margin:18px 0 8px;font-size:15px}
+.invoice th{text-align:left;background:#f4f7fc;border-bottom:2px solid #d9e1ee;padding:9px 10px}
+.invoice td{border-bottom:1px solid #e4ebf5;padding:9px 10px;vertical-align:top}
+.invoice .num{text-align:right;white-space:nowrap}
+.invoice .totals{margin-left:auto;width:min(320px,100%);font-size:16px}
+.invoice .totals .row{display:flex;justify-content:space-between;padding:7px 10px}
+.invoice .totals .grand{border-top:2.5px solid #0B132B;font-weight:900;font-size:19px;margin-top:4px;padding-top:11px}
+.invoice .paybox{margin-top:22px;background:#f4f7fc;border-radius:11px;padding:15px 17px;font-size:14.5px;line-height:1.6;white-space:pre-line}
+.content-section{max-width:820px;line-height:1.7;font-size:16.5px}
+.content-section h2{font-size:27px;margin:36px 0 12px;line-height:1.25}
+.content-section h3{font-size:20px;margin:24px 0 8px}
+.content-section table{width:100%;border-collapse:collapse;margin:16px 0}
+.content-section th,.content-section td{border:1px solid #d9e1ee;padding:10px 12px;text-align:left}
+.content-section th{background:#f4f7fc}
+.faq-item{border:1px solid #d9e1ee;border-radius:12px;padding:16px 18px;margin:12px 0;background:#fff}
+.faq-item h3{margin-top:0}
+@media(max-width:900px){.inv-grid{grid-template-columns:1fr}.panel{padding:19px}.invoice{padding:22px 17px}.invoice .inv-title{text-align:left}.invoice .inv-meta{text-align:left}.two{grid-template-columns:1fr}.item-row,.item-head{grid-template-columns:1fr 62px 92px 32px}}
+@media print{
+ body *{visibility:hidden}
+ #invoicePreview,#invoicePreview *{visibility:visible}
+ #invoicePreview{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none;border-radius:0;padding:10px}
+ @page{margin:14mm}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="brand-logo" aria-label="WEBSOL Digital Solutions Home"><img src="assets/images/logo.png" alt="WEBSOL Digital Solutions Logo" class="brand-logo-img"></a>
+<nav class="main-nav" aria-label="Main Navigation"><ul class="nav-list">
+<li><a href="index.html" class="nav-link">Home</a></li>
+<li><a href="web-development-projects.html" class="nav-link">Web Development Projects</a></li>
+<li><a href="local-seo-services-new-zealand.html" class="nav-link">SEO Services</a></li>
+<li><a href="about.html" class="nav-link">About</a></li>
+<li><a href="contact.html" class="nav-link">Contact Us</a></li>
+</ul></nav>
+<div class="header-actions"><a href="index.html#estimator" class="btn btn-primary btn-sm">Cost Calculator</a></div>
+<button class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div>
+</header>
+<main class="tool-wrap">
+<nav class="breadcrumbs-wrap" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <span aria-current="page">Invoice Generator NZ</span></nav>
+<section class="tool-hero">
+<h1>Invoice Generator NZ — Free GST Tax Invoice Maker</h1>
+<p><strong>Quick answer:</strong> fill in your business, your client and what you supplied, and this generator builds a New Zealand invoice with <strong>GST at 15%</strong> worked out instantly. If you are GST registered it produces a <strong>tax invoice</strong> showing the GST-exclusive amount, the GST and the total; if you are not registered, it correctly drops the GST line and the “tax invoice” title. A live checker warns you about the IRD requirements for your invoice size — your GST number over <strong>$200</strong>, and your client’s name plus an identifier over <strong>$1,000</strong>. Then print it or save it as a PDF. <strong>No sign-up, no watermark, and nothing you type is sent anywhere</strong> — it all happens in your browser.</p>
+</section>
+
+<div class="inv-grid">
+<section class="panel" aria-label="Invoice details">
+<h2>Your invoice details</h2>
+<div class="field"><label>Are you GST registered?</label>
+<div class="toggle" role="group" aria-label="GST registered">
+<button type="button" id="gstYes" aria-pressed="true">Yes — charge 15% GST</button>
+<button type="button" id="gstNo" aria-pressed="false">No — no GST</button>
+</div>
+<small>Registration is compulsory at $60,000 turnover (last or next 12 months). Not sure? Check with our <a href="/gst-registration-threshold-checker-nz">GST Registration Threshold Checker</a>.</small></div>
+<div class="field" id="priceModeWrap"><label>My item prices are</label>
+<div class="toggle" role="group" aria-label="Prices include or exclude GST">
+<button type="button" id="modeExcl" aria-pressed="true">Excluding GST</button>
+<button type="button" id="modeIncl" aria-pressed="false">Including GST</button>
+</div></div>
+<div class="two">
+<div class="field"><label for="bizName">Your business name *</label><input id="bizName" type="text" value="Aroha Design Studio" autocomplete="organization"></div>
+<div class="field"><label for="gstNumber">GST number (optional)</label><input id="gstNumber" type="text" value="123-456-789" inputmode="numeric"><small>Required on invoices over $200 if GST registered. Your GST number is your IRD number.</small></div>
+</div>
+<div class="field"><label for="bizDetails">Your address / email / phone (optional)</label><textarea id="bizDetails" rows="2">12 Queen Street, Auckland 1010
+hello@example.co.nz</textarea></div>
+<div class="two">
+<div class="field"><label for="clientName">Client name *</label><input id="clientName" type="text" value="Kowhai Cafe Ltd"></div>
+<div class="field"><label for="clientDetails">Client address / email / NZBN</label><textarea id="clientDetails" rows="2">45 Cuba Street, Wellington 6011</textarea><small>Needed over $1,000 if the client is GST registered.</small></div>
+</div>
+<div class="two">
+<div class="field"><label for="invNumber">Invoice number</label><input id="invNumber" type="text" value="INV-1001"></div>
+<div class="field"><label for="issueDate">Issue date</label><input id="issueDate" type="date"></div>
+</div>
+<div class="field"><label for="dueDate">Due date</label><input id="dueDate" type="date"></div>
+<h2 style="margin-top:20px">Items</h2>
+<div class="item-head"><span>Description</span><span>Qty</span><span>Rate (NZD)</span><span></span></div>
+<div id="items"></div>
+<button type="button" class="add-btn" id="addItem">+ Add item</button>
+<div class="field"><label for="payDetails">Payment details</label><textarea id="payDetails" rows="3">Please pay by bank transfer to:
+Aroha Design Studio — 12-3456-7890123-00
+Reference: INV-1001</textarea></div>
+<div class="field"><label for="notes">Notes (optional)</label><textarea id="notes" rows="2">Payment due within 14 days. Thank you for your business.</textarea></div>
+<p class="error" id="err" role="alert"></p>
+<button type="button" class="print-btn" id="printBtn">Print / Save as PDF</button>
+<button type="button" class="reset-btn" id="resetBtn" style="margin-top:10px">Reset to example</button>
+<div class="check-box" id="checkBox" aria-live="polite"></div>
+<p style="font-size:14px;line-height:1.55;color:#5b6b82;margin-top:14px"><strong>Privacy:</strong> no data is sent anywhere. Your details, client details and bank account stay in this browser tab and are cleared when you close or refresh the page — so save the PDF before you leave.</p>
+</section>
+
+<section aria-label="Invoice preview">
+<div class="invoice" id="invoicePreview">
+<div class="inv-top">
+<div><div class="biz" id="pBiz">Aroha Design Studio</div><div class="muted" id="pBizDetails"></div><div class="muted" id="pGst"></div></div>
+<div><div class="inv-title" id="pTitle">TAX INVOICE</div><div class="inv-meta" id="pMeta"></div></div>
+</div>
+<h3>Bill to</h3>
+<div style="font-weight:800;font-size:17px" id="pClient"></div>
+<div class="muted" id="pClientDetails"></div>
+<table><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Rate</th><th class="num">Amount</th></tr></thead>
+<tbody id="pItems"></tbody></table>
+<div class="totals" id="pTotals"></div>
+<div class="paybox" id="pPay"></div>
+<div class="muted" id="pNotes" style="margin-top:14px"></div>
+</div>
+</section>
+</div>
+
+<section class="content-section">
+<h2>How to make a GST invoice in NZ</h2>
+<p><strong>Short version:</strong> decide whether you are GST registered, list what you supplied with quantities and rates, show the GST separately if you are registered, add your payment details and a due date, then send it and keep a copy for 7 years. This generator does the maths and the layout; the steps below explain what each part is for.</p>
+<ol>
+<li><strong>Set your GST status first.</strong> If you are registered with Inland Revenue, you charge 15% GST on most sales and the document is a tax invoice. If you are not registered — usually because your turnover is under the $60,000 threshold — you charge no GST and the document is just an invoice. Getting this wrong in either direction causes problems: charging GST while unregistered is not allowed, and a registered seller who leaves GST off still owes IRD the GST inside the price.</li>
+<li><strong>Identify yourself.</strong> Your name or trade name goes on every invoice. Your GST number is required once the sale is over $200 including GST, and it is worth showing on every invoice anyway — business clients need it to claim their GST back, and a missing number is the most common reason an accounts department sends an invoice back unpaid.</li>
+<li><strong>Identify the client.</strong> A name is enough for small sales. Over $1,000, if the buyer is GST registered, IRD also wants one identifier: their address, phone, email, trading name, NZBN or website.</li>
+<li><strong>Describe what you supplied.</strong> “Services rendered” is weak. “Website design — 10 hours” or “Hot water cylinder, supplied and installed” tells the client, their accountant and IRD exactly what the money was for. Quantities and rates make the total checkable.</li>
+<li><strong>Show the GST clearly.</strong> The clearest format, and the one this tool uses, is three lines: amount excluding GST, GST at 15%, and total including GST. IRD also accepts a GST-inclusive total with a statement that GST is included, when everything is at the standard rate.</li>
+<li><strong>Make it easy to pay.</strong> Invoice number, issue date, due date, bank account and the reference you want on the payment. Most late payments are confusion, not refusal — remove every reason to ask a question.</li>
+</ol>
+
+<h2>Worked example: a $1,253.50 tax invoice</h2>
+<p>The example loaded in the generator is a designer billing a cafe. Design work is 10 hours at $85.00 an hour, which is $850.00, plus $240.00 of materials. The subtotal excluding GST is $1,090.00. GST at 15% is $1,090.00 × 0.15 = $163.50. The total the cafe pays is $1,253.50.</p>
+<p>Because the total is over $1,000 and the cafe is GST registered, the invoice needs the cafe’s name plus an identifier — its street address is shown — as well as the designer’s GST number. The cafe claims the $163.50 back in its GST return, so the real cost to the cafe is the $1,090.00. If the same designer were not GST registered, the invoice would simply total $1,090.00 with no GST line and no “tax invoice” title — try the toggle above and watch the preview change.</p>
+<p>Working the other way: if you quoted a GST-inclusive price, the GST inside it is 3/23 of the total. A $1,150.00 inclusive quote contains $150.00 of GST and $1,000.00 of income. Switch the generator to “Including GST” and it does that split for you — multiplying an inclusive price by 0.15 instead overstates the GST, a classic small-business error.</p>
+
+<h2>What IRD requires: the $200 and $1,000 bands</h2>
+<p>Since 1 April 2023 the old “tax invoice” rules were replaced by <strong>taxable supply information</strong> — the minimum details buyers and sellers must keep as evidence of a sale. You may still mark the document “tax invoice”, and most businesses do. What is required depends on the GST-inclusive value of the sale (checked against IRD’s GST guide IR375 on 24 December 2026):</p>
+<table>
+<tr><th>Detail</th><th>$200 or less</th><th>Over $200 to $1,000</th><th>Over $1,000</th></tr>
+<tr><td>Your name or trade name</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Invoice date (or time of supply)</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Description of goods or services</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Amount</td><td>Total</td><td>GST shown clearly</td><td>GST shown clearly</td></tr>
+<tr><td>Your GST number</td><td>Not required</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Buyer name + one identifier</td><td>No</td><td>No</td><td>Yes, if buyer is GST registered</td></tr>
+</table>
+<p>For sales of $200 or less you do not have to give the buyer anything, though both sides keep their own records. For sales over $200, a GST-registered buyer can ask for the information and you must provide it within 28 days of the request, or by another date you both agree. Amounts must be in New Zealand dollars, and records are kept for 7 years. The checker under the form applies these bands to your invoice as you type.</p>
+
+<h2>Methodology</h2>
+<p>Line amounts are quantity × rate, rounded to cents. In “excluding GST” mode the subtotal is the sum of the lines, GST is 15% of the subtotal rounded to the nearest cent, and the total is subtotal plus GST. In “including GST” mode the lines sum to the GST-inclusive total, the GST component is 3/23 of that total, and the subtotal is the remainder — the same split IRD describes for GST-inclusive prices. When GST registered is set to No, no GST is calculated or shown and the document is titled “Invoice”. The compliance checker compares the GST-inclusive total against the $200 and $1,000 bands and flags missing GST number or client identifier fields. Dates are shown in New Zealand format. Nothing is transmitted or stored; the preview and PDF are produced entirely by your browser’s print function.</p>
+
+<h2>Limitations — what this tool does not do</h2>
+<ul>
+<li><strong>Standard-rated NZ sales only.</strong> It does not handle zero-rated supplies (such as many exports), exempt supplies (residential rent, financial services), or mixed invoices where some lines are zero-rated. If your supply is zero-rated, get advice before invoicing — the wording matters.</li>
+<li><strong>NZD only, one GST rate.</strong> No foreign currency conversion and no other countries’ tax rates.</li>
+<li><strong>Not accounting software.</strong> It does not save clients, number invoices automatically, send email, track who has paid, chase overdue invoices, or file your GST return. It makes one correct invoice at a time.</li>
+<li><strong>No record keeping.</strong> Because nothing is stored, saving the PDF and filing it is up to you. IRD expects records kept for 7 years.</li>
+<li><strong>General information, not tax advice.</strong> Rules were checked against IRD on 24 December 2026. Unusual supplies — property, secondhand goods, imported services — have extra rules; check with IRD or an accountant.</li>
+</ul>
+
+<h2>Common invoicing mistakes</h2>
+<ul>
+<li><strong>Charging GST while not registered.</strong> Under the $60,000 threshold with no voluntary registration, there is no GST to charge. Use the No setting.</li>
+<li><strong>Calling it a tax invoice when it is not one.</strong> Only GST-registered sellers issue tax invoices. The title follows your toggle here for exactly this reason.</li>
+<li><strong>Missing GST number on a bigger job.</strong> Over $200 it is required, and your client cannot claim the GST without it — so payment waits.</li>
+<li><strong>GST maths on inclusive prices.</strong> GST inside a GST-inclusive total is 3/23 of it, not 15% of it. On $1,150 the difference is $22.50 of overstated GST.</li>
+<li><strong>No due date or payment reference.</strong> “Payable on receipt” with no bank details invites delay. State the date and the exact reference.</li>
+<li><strong>Reusing invoice numbers.</strong> Each invoice needs its own number so payments, credit notes and GST returns can be matched. If you fix a mistake after sending, issue a corrected invoice or supply correction information rather than quietly editing the original.</li>
+<li><strong>Forgetting the copy.</strong> The invoice you send is also your record for income tax and GST. Save every PDF in one folder, named by invoice number.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What must be on a tax invoice in NZ?</h3><p>Your name or trade name, the date, a description and the amount on every sale. Over $200 including GST, add your GST number and show the GST clearly. Over $1,000 to a GST-registered buyer, add their name and one identifier such as address, phone, email, trading name, NZBN or website. Since 1 April 2023 IRD calls this taxable supply information.</p></div>
+<div class="faq-item"><h3>Can I issue a tax invoice if I am not GST registered?</h3><p>No. You must not charge GST and should not call the document a tax invoice. Set “GST registered” to No above and the title and GST line are removed. Registration becomes compulsory at $60,000 turnover in the last or next 12 months — see our <a href="/gst-registration-threshold-checker-nz">GST Registration Threshold Checker</a>.</p></div>
+<div class="faq-item"><h3>How is GST worked out on an invoice?</h3><p>GST is 15%. On GST-exclusive prices: subtotal × 0.15, added on top — $1,090.00 + $163.50 = $1,253.50. Inside a GST-inclusive total the GST is 3/23 of it — $1,150.00 contains $150.00 GST. Both entry modes are supported above; you can also use our <a href="/gst-calculator-nz">GST Calculator NZ</a> for a single amount.</p></div>
+<div class="faq-item"><h3>Do I have to give a tax invoice for sales of $200 or less?</h3><p>You do not have to provide the information to the buyer at $200 or less, but both sides keep their own records. Over $200, a GST-registered buyer can request it and you must provide it within 28 days, or by an agreed date.</p></div>
+<div class="faq-item"><h3>Is this generator free, and where does my data go?</h3><p>Free, no sign-up, no watermark, unlimited invoices. Nothing you type is sent anywhere or stored — it runs entirely in your browser, and refreshing clears the form. Save the PDF before leaving the page.</p></div>
+<div class="faq-item"><h3>How do I save the invoice as a PDF?</h3><p>Press <strong>Print / Save as PDF</strong> and choose “Save as PDF” as the destination in the print window. Only the invoice prints; the form and page text are hidden automatically.</p></div>
+<div class="faq-item"><h3>How long do I keep invoices?</h3><p>Keep business records, including invoices issued and received, for 7 years, in English or te reo Maori unless IRD approves otherwise, with GST amounts in NZD.</p></div>
+
+<h2>More free NZ tools</h2>
+<p>Contracting and invoicing go together: work out how much of each invoice to put aside for tax and ACC with the <a href="/contractor-tax-set-aside-calculator-nz">Contractor Tax Set-Aside Calculator NZ</a>, check whether you must register for GST with the <a href="/gst-registration-threshold-checker-nz">GST Registration Threshold Checker</a>, or split a single GST amount with the <a href="/gst-calculator-nz">GST Calculator NZ</a>. All Websol tools are free, with rates checked against IRD — start from the <a href="/">Websol home page</a>.</p>
+</section>
+</main>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var gstReg=true, incl=false;
+var defaults={bizName:"Aroha Design Studio",gstNumber:"123-456-789",bizDetails:"12 Queen Street, Auckland 1010\nhello@example.co.nz",clientName:"Kowhai Cafe Ltd",clientDetails:"45 Cuba Street, Wellington 6011",invNumber:"INV-1001",payDetails:"Please pay by bank transfer to:\nAroha Design Studio — 12-3456-7890123-00\nReference: INV-1001",notes:"Payment due within 14 days. Thank you for your business.",items:[["Website design services (hours)",10,85],["Materials and stock images",1,240]]};
+function money(n){return "$"+n.toLocaleString("en-NZ",{minimumFractionDigits:2,maximumFractionDigits:2})}
+function fmtDate(v){if(!v)return "";var p=v.split("-");if(p.length!==3)return v;var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];return parseInt(p[2],10)+" "+m[parseInt(p[1],10)-1]+" "+p[0]}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function addRow(desc,qty,rate){
+ var row=document.createElement("div");row.className="item-row";
+ row.innerHTML='<input type="text" class="i-desc" placeholder="Description" aria-label="Item description"><input type="number" class="i-qty" min="0" step="any" aria-label="Quantity"><input type="number" class="i-rate" min="0" step="any" aria-label="Rate in NZD"><button type="button" class="del-btn" aria-label="Remove item">&times;</button>';
+ row.querySelector(".i-desc").value=desc;row.querySelector(".i-qty").value=qty;row.querySelector(".i-rate").value=rate;
+ row.querySelector(".del-btn").addEventListener("click",function(){row.remove();update()});
+ $("items").appendChild(row);
+}
+function setToggle(){
+ $("gstYes").setAttribute("aria-pressed",gstReg?"true":"false");
+ $("gstNo").setAttribute("aria-pressed",gstReg?"false":"true");
+ $("modeExcl").setAttribute("aria-pressed",incl?"false":"true");
+ $("modeIncl").setAttribute("aria-pressed",incl?"true":"false");
+ $("priceModeWrap").style.display=gstReg?"":"none";
+ $("gstNumber").disabled=!gstReg;
+}
+function update(){
+ setToggle();
+ var errors=[],rows=document.querySelectorAll("#items .item-row"),lines=[],sum=0;
+ rows.forEach(function(r){
+  var d=r.querySelector(".i-desc").value.trim();
+  var q=parseFloat(r.querySelector(".i-qty").value),rate=parseFloat(r.querySelector(".i-rate").value);
+  if(isNaN(q)||isNaN(rate)){if(d||r.querySelector(".i-qty").value||r.querySelector(".i-rate").value)errors.push("Every item needs a quantity and a rate.");return}
+  if(q<0||rate<0){errors.push("Quantities and rates cannot be negative.");return}
+  var amt=Math.round(q*rate*100)/100;sum+=amt;
+  lines.push({d:d||"Item",q:q,rate:rate,amt:amt});
+ });
+ if(!lines.length)errors.push("Add at least one item with a quantity and rate.");
+ if(!$("bizName").value.trim())errors.push("Your business name is required on every invoice.");
+ if(!$("clientName").value.trim())errors.push("Client name is required.");
+ var issue=$("issueDate").value,due=$("dueDate").value;
+ if(issue&&due&&due<issue)errors.push("Due date is before the issue date.");
+ var subtotal,gst,total;
+ if(!gstReg){subtotal=sum;gst=0;total=sum}
+ else if(incl){total=sum;gst=Math.round(total*3/23*100)/100;subtotal=Math.round((total-gst)*100)/100}
+ else{subtotal=sum;gst=Math.round(subtotal*0.15*100)/100;total=Math.round((subtotal+gst)*100)/100}
+ $("err").textContent=errors.length?errors[0]:"";
+ $("pTitle").textContent=gstReg?"TAX INVOICE":"INVOICE";
+ $("pBiz").textContent=$("bizName").value.trim()||"Your business name";
+ $("pBizDetails").textContent=$("bizDetails").value.trim();
+ $("pGst").textContent=(gstReg&&$("gstNumber").value.trim())?"GST number: "+$("gstNumber").value.trim():"";
+ var meta="";
+ if($("invNumber").value.trim())meta+="Invoice #: "+esc($("invNumber").value.trim())+"<br>";
+ if(issue)meta+="Issued: "+fmtDate(issue)+"<br>";
+ if(due)meta+="Due: "+fmtDate(due);
+ $("pMeta").innerHTML=meta;
+ $("pClient").textContent=$("clientName").value.trim()||"Client name";
+ $("pClientDetails").textContent=$("clientDetails").value.trim();
+ $("pItems").innerHTML=lines.map(function(l){return "<tr><td>"+esc(l.d)+"</td><td class='num'>"+l.q+"</td><td class='num'>"+money(l.rate)+"</td><td class='num'>"+money(l.amt)+"</td></tr>"}).join("")||"<tr><td colspan='4'>No items yet</td></tr>";
+ var t="";
+ if(gstReg){t+="<div class='row'><span>Subtotal (excl. GST)</span><strong>"+money(subtotal)+"</strong></div><div class='row'><span>GST 15%</span><strong>"+money(gst)+"</strong></div><div class='row grand'><span>Total due (NZD)</span><span>"+money(total)+"</span></div>"}
+ else{t+="<div class='row grand'><span>Total due (NZD)</span><span>"+money(total)+"</span></div><div class='row' style='font-size:13.5px;color:#5b6b82'><span>No GST charged — not GST registered</span></div>"}
+ $("pTotals").innerHTML=t;
+ $("pPay").textContent=$("payDetails").value.trim();
+ $("pPay").style.display=$("payDetails").value.trim()?"":"none";
+ $("pNotes").textContent=$("notes").value.trim();
+ // IRD compliance checker
+ var band,items=[];
+ if(!gstReg){
+  band="Not GST registered — this is an invoice, not a tax invoice";
+  items.push("<span class='ok'>Correct:</span> no GST line and no “tax invoice” title.");
+  items.push("Keep a copy for 7 years. If turnover reaches $60,000 (last or next 12 months) you must register and start charging GST.");
+ }else if(total<=200){
+  band="Sale of $200 or less (incl. GST) — lightest IRD band";
+  items.push("Required records: your name, date, description, amount — all on this invoice.");
+  items.push("You do not have to provide this to the buyer, but both sides keep records.");
+ }else if(total<=1000){
+  band="Sale over $200 up to $1,000 (incl. GST)";
+  items.push($("gstNumber").value.trim()?"<span class='ok'>GST number shown.</span>":"<span class='warn'>Missing:</span> your GST number is required over $200.");
+  items.push("<span class='ok'>GST shown clearly</span> (excl. amount, GST, total).");
+  items.push("Buyer details are not required in this band.");
+ }else{
+  band="Sale over $1,000 (incl. GST) — fullest IRD band";
+  items.push($("gstNumber").value.trim()?"<span class='ok'>GST number shown.</span>":"<span class='warn'>Missing:</span> your GST number is required over $200.");
+  items.push("<span class='ok'>GST shown clearly</span> (excl. amount, GST, total).");
+  items.push($("clientName").value.trim()&&$("clientDetails").value.trim()?"<span class='ok'>Buyer name + identifier shown</span> (required if buyer is GST registered).":"<span class='warn'>Missing:</span> over $1,000, a GST-registered buyer needs their name plus one identifier (address, phone, email, trading name, NZBN or website).");
+ }
+ $("checkBox").innerHTML="<strong>IRD check — "+esc(band)+"</strong><ul>"+items.map(function(i){return "<li>"+i+"</li>"}).join("")+"</ul>";
+}
+function reset(){
+ gstReg=true;incl=false;
+ ["bizName","gstNumber","bizDetails","clientName","clientDetails","invNumber","payDetails","notes"].forEach(function(k){$(k).value=defaults[k]});
+ var today=new Date(),due=new Date(Date.now()+14*864e5);
+ function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+ $("issueDate").value=iso(today);$("dueDate").value=iso(due);
+ $("items").innerHTML="";
+ defaults.items.forEach(function(i){addRow(i[0],i[1],i[2])});
+ update();
+}
+$("gstYes").addEventListener("click",function(){gstReg=true;update()});
+$("gstNo").addEventListener("click",function(){gstReg=false;update()});
+$("modeExcl").addEventListener("click",function(){incl=false;update()});
+$("modeIncl").addEventListener("click",function(){incl=true;update()});
+$("addItem").addEventListener("click",function(){addRow("",1,"");update()});
+$("resetBtn").addEventListener("click",reset);
+$("printBtn").addEventListener("click",function(){update();if($("err").textContent){$("err").scrollIntoView({behavior:"smooth",block:"center"});return}window.print()});
+document.addEventListener("input",function(e){if(e.target.closest(".panel"))update()});
+reset();
+})();
+</script>
+</body>
+</html>
