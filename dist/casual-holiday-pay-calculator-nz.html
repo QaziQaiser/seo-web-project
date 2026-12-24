@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casual Holiday Pay Calculator NZ — 8% Pay-As-You-Go Checker</title>
+<meta name="description" content="Free NZ casual holiday pay checker: work out the 8% pay-as-you-go amount from gross pay or hourly rate and hours, total pay, annual estimate, and whether your payslip is underpaying you.">
+<meta name="theme-color" content="#0B132B">
+<link rel="canonical" href="https://websol.nz/casual-holiday-pay-calculator-nz">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_NZ">
+<meta property="og:site_name" content="Websol Digital Solutions">
+<meta property="og:title" content="Casual Holiday Pay Calculator NZ — 8% Pay-As-You-Go Checker">
+<meta property="og:description" content="Is your 8% casual holiday pay right? Check the amount, total pay and payslip line against Employment NZ rules for casual and fixed-term workers.">
+<meta property="og:url" content="https://websol.nz/casual-holiday-pay-calculator-nz">
+<meta property="og:image" content="https://websol.nz/assets/images/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Casual Holiday Pay Calculator NZ (Free 8% Checker)">
+<meta name="twitter:description" content="Gross pay or hourly rate + hours in, correct 8% holiday pay, total pay, annual estimate and underpaid check out.">
+<meta name="twitter:image" content="https://websol.nz/assets/images/logo.png">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="shortcut icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://websol.nz/casual-holiday-pay-calculator-nz#app","name":"Casual Holiday Pay Calculator NZ","url":"https://websol.nz/casual-holiday-pay-calculator-nz","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"en-NZ","dateModified":"2026-12-24","offers":{"@type":"Offer","price":"0","priceCurrency":"NZD"},"description":"Enter gross pay for the period, or hourly rate and hours, plus pay frequency, employment type and whether the 8% is shown separately, to check New Zealand pay-as-you-go holiday pay: the 8% amount, total pay, annual estimate and any payslip shortfall."},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://websol.nz/"},{"@type":"ListItem","position":2,"name":"Casual Holiday Pay Calculator NZ","item":"https://websol.nz/casual-holiday-pay-calculator-nz"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do casual workers get holiday pay in New Zealand?","acceptedAnswer":{"@type":"Answer","text":"Yes. Casuals are employees, so annual holidays still apply. Where work is so irregular or intermittent that giving 4 weeks of paid annual holidays is impracticable, the employer and employee can agree in the employment agreement to pay at least 8% of gross earnings on top of each pay instead — called pay-as-you-go holiday pay. A casual label on its own does not qualify."}},
+{"@type":"Question","name":"How is 8% holiday pay calculated?","acceptedAnswer":{"@type":"Answer","text":"Multiply gross earnings for the pay period by 0.08 and add the result to gross pay. For example, 30 hours at $25 an hour is $750 gross, 8% is $60, and total gross pay is $810. Overtime and other gross earnings in the period are included in the figure the 8% is worked out on."}},
+{"@type":"Question","name":"Can an employer pay 8% instead of annual leave in NZ?","acceptedAnswer":{"@type":"Answer","text":"Only in limited circumstances under section 28 of the Holidays Act 2003: the work is so irregular or intermittent that 4 weeks of annual holidays is impracticable, or the employee is on a genuine fixed-term agreement of less than 12 months. It must also be agreed in the employment agreement, be at least 8% of gross earnings, and be an identifiable component of pay. Permanent or regular part-time staff cannot be put on 8% instead of leave, even if they agree."}},
+{"@type":"Question","name":"What if the 8% is not shown separately on my payslip?","acceptedAnswer":{"@type":"Answer","text":"The 8% must be an identifiable component of your pay; Employment New Zealand says showing it as a separate amount on the payslip is good practice. If it is simply rolled into your hourly rate with nothing identifying it, the arrangement does not meet the rules. Ask your employer to show the calculation and what gross earnings it was based on — you are entitled to see your wage, time and holiday records."}},
+{"@type":"Question","name":"Is 8% holiday pay included in the hourly rate?","acceptedAnswer":{"@type":"Answer","text":"It should be on top of your pay, not hidden inside it. A $25 hourly rate plus 8% pay-as-you-go is $27 an hour in total, with the $2 shown as an identifiable amount. If an advertised rate says it includes holiday pay, check your employment agreement and payslip for the separate 8% component."}},
+{"@type":"Question","name":"What happens if 8% was paid when it should not have been?","acceptedAnswer":{"@type":"Answer","text":"If an employer incorrectly pays annual holiday pay as pay-as-you-go where the section 28 conditions do not apply and employment has continued for 12 months or more, the employee becomes entitled to 4 weeks of paid annual holidays despite those payments. This is why employers should review casual arrangements when work becomes regular."}},
+{"@type":"Question","name":"Does 8% holiday pay replace sick leave and public holidays?","acceptedAnswer":{"@type":"Answer","text":"No. Pay-as-you-go 8% is instead of the 4 weeks of annual holidays only. Public holiday entitlements, and sick, bereavement and family violence leave once the qualifying tests are met, are separate entitlements that the 8% does not replace."}}
+]}
+]}
+</script>
+<style>
+.tool-wrap{max-width:1080px;margin:0 auto;padding:24px 16px 56px}
+.tool-hero{padding:28px 0 8px}
+.tool-hero h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:8px 0 12px}
+.tool-hero p{max-width:760px;font-size:17px;line-height:1.6}
+.breadcrumbs-wrap{font-size:14px;margin-top:18px}
+.calc-card{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #d9e1ee;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 12px 34px rgba(11,19,43,.08);margin:22px 0 36px}
+.calc-inputs,.calc-results{padding:26px}
+.calc-results{background:#0B132B;color:#fff}
+.calc-results h2{color:#fff}
+.calc-card h2{font-size:21px;margin:0 0 18px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:7px}
+.field small{display:block;color:#5b6b82;margin-top:5px;line-height:1.45}
+.field input[type=number],.field select{width:100%;box-sizing:border-box;padding:13px 14px;border:1.5px solid #c4d0e2;border-radius:10px;font-size:17px;background:#fff}
+.field input:focus,.field select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563eb}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toggle{display:flex;gap:8px;flex-wrap:wrap}
+.toggle button{flex:1;padding:12px 8px;border:1.5px solid #c4d0e2;background:#f4f7fc;border-radius:10px;font-weight:700;cursor:pointer;font-size:15px}
+.toggle button[aria-pressed=true]{background:#2563eb;border-color:#2563eb;color:#fff}
+.error{color:#b42318;font-weight:600;min-height:22px;margin:4px 0 10px}
+.reset-btn{width:100%;padding:13px;border-radius:10px;border:1.5px solid #c4d0e2;background:#fff;font-weight:800;cursor:pointer;font-size:16px}
+.result-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:16px}
+.result-row strong{white-space:nowrap}
+.safe-box{margin-top:20px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px}
+.safe-box .amount{font-size:44px;font-weight:900;line-height:1.1;letter-spacing:1px}
+.note{font-size:14px;line-height:1.55;opacity:.88}
+.warn-box{margin-top:16px;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.45);border-radius:14px;padding:16px;font-size:15px;line-height:1.55}
+.ok-box{margin-top:16px;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);border-radius:14px;padding:16px;font-size:15px;line-height:1.55}
+.content-section{max-width:820px;line-height:1.7;font-size:16.5px}
+.content-section h2{font-size:27px;margin:36px 0 12px;line-height:1.25}
+.content-section h3{font-size:20px;margin:24px 0 8px}
+.content-section table{width:100%;border-collapse:collapse;margin:16px 0}
+.content-section th,.content-section td{border:1px solid #d9e1ee;padding:10px 12px;text-align:left}
+.content-section th{background:#f4f7fc}
+.faq-item{border:1px solid #d9e1ee;border-radius:12px;padding:16px 18px;margin:12px 0;background:#fff}
+.faq-item h3{margin-top:0}
+@media(max-width:820px){.calc-card{grid-template-columns:1fr}.calc-inputs,.calc-results{padding:20px}.safe-box .amount{font-size:36px}.content-section table{font-size:14px}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="brand-logo" aria-label="WEBSOL Digital Solutions Home"><img src="assets/images/logo.png" alt="WEBSOL Digital Solutions Logo" class="brand-logo-img"></a>
+<nav class="main-nav" aria-label="Main Navigation"><ul class="nav-list">
+<li><a href="index.html" class="nav-link">Home</a></li>
+<li><a href="web-development-projects.html" class="nav-link">Web Development Projects</a></li>
+<li><a href="local-seo-services-new-zealand.html" class="nav-link">SEO Services</a></li>
+<li><a href="about.html" class="nav-link">About</a></li>
+<li><a href="contact.html" class="nav-link">Contact Us</a></li>
+</ul></nav>
+<div class="header-actions"><a href="index.html#estimator" class="btn btn-primary btn-sm">Cost Calculator</a></div>
+<button class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div>
+</header>
+<main class="tool-wrap">
+<nav class="breadcrumbs-wrap" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <span aria-current="page">Casual Holiday Pay Calculator NZ</span></nav>
+<section class="tool-hero">
+<h1>Casual 8% Holiday Pay Checker NZ</h1>
+<p><strong>Quick answer:</strong> some casual and short fixed-term workers in New Zealand are paid annual holidays as <strong>pay-as-you-go</strong> — at least <strong>8% of gross earnings on top of each pay</strong>, instead of 4 weeks of paid annual holidays. The maths is simple: gross pay &times; 0.08. Thirty hours at $25 an hour is $750 gross, so the 8% line should be <strong>$60</strong> and total gross pay <strong>$810</strong>. The harder part is whether 8% is allowed at all, whether it was agreed in your employment agreement, and whether it shows as a separate amount. This checker does the amount and the payslip check together; nothing you type leaves your device.</p>
+</section>
+
+<section class="calc-card" aria-label="Casual holiday pay calculator">
+<div class="calc-inputs">
+<h2>Your pay and payslip</h2>
+<div class="field">
+<label>How do you want to enter pay?</label>
+<div class="toggle" role="group" aria-label="Pay entry mode">
+<button type="button" id="modeHourly" aria-pressed="true">Hourly rate + hours</button>
+<button type="button" id="modeGross" aria-pressed="false">Gross pay for period</button>
+</div>
+</div>
+<div id="hourlyFields">
+<div class="field">
+<label>Hourly rate and hours this pay period</label>
+<div class="two-col">
+<input type="number" id="rate" value="25" min="0" step="any" inputmode="decimal" aria-label="Hourly rate, dollars">
+<input type="number" id="hours" value="30" min="0" step="any" inputmode="decimal" aria-label="Hours worked this pay period">
+</div>
+<small>Your base hourly rate before the 8%, and total hours in the period. If overtime is paid at a higher rate, use gross pay mode instead so the overtime is included.</small>
+</div>
+</div>
+<div id="grossFields" hidden>
+<div class="field">
+<label for="gross">Gross pay for the period, before 8% ($)</label>
+<input type="number" id="gross" value="750" min="0" step="any" inputmode="decimal">
+<small>All gross earnings for the period before tax and before the 8% is added — wages, overtime and other payments your agreement requires.</small>
+</div>
+</div>
+<div class="field">
+<label for="frequency">Pay frequency</label>
+<select id="frequency">
+<option value="weekly">Weekly</option>
+<option value="fortnightly" selected>Fortnightly</option>
+<option value="fourweekly">Four-weekly</option>
+<option value="monthly">Monthly</option>
+</select>
+<small>Used for the annual estimate only — the 8% itself is worked out per pay period.</small>
+</div>
+<div class="field">
+<label for="empType">Employment type</label>
+<select id="empType">
+<option value="casual" selected>Casual (irregular / intermittent work)</option>
+<option value="fixedterm">Fixed-term, less than 12 months</option>
+</select>
+<small>Pay-as-you-go is only allowed for these two situations — and a &ldquo;casual&rdquo; label alone is not enough if your work is actually regular.</small>
+</div>
+<div class="field">
+<label>Is the 8% shown separately on your payslip?</label>
+<div class="toggle" role="group" aria-label="8 percent shown separately">
+<button type="button" id="shownYes" aria-pressed="true">Yes, separate line</button>
+<button type="button" id="shownNo" aria-pressed="false">No / not sure</button>
+</div>
+<small>It must be an identifiable component of your pay. Employment NZ says a separate payslip amount (and separate pay code) is good practice.</small>
+</div>
+<div class="field" id="payslipField">
+<label for="payslipAmount">8% amount on your payslip ($) — optional</label>
+<input type="number" id="payslipAmount" placeholder="e.g. 60" min="0" step="any" inputmode="decimal">
+<small>Enter the actual holiday pay line from your payslip and the checker will tell you if it is short, and by how much.</small>
+</div>
+<div class="field">
+<label>Agreed in your employment agreement?</label>
+<div class="toggle" role="group" aria-label="Agreed in employment agreement">
+<button type="button" id="agreeYes" aria-pressed="true">Yes, in writing</button>
+<button type="button" id="agreeNo" aria-pressed="false">No</button>
+<button type="button" id="agreeUnsure" aria-pressed="false">Not sure</button>
+</div>
+<small>Pay-as-you-go must be agreed in the employment agreement — a verbal &ldquo;we add 8%&rdquo; is not enough.</small>
+</div>
+<p class="error" id="error" role="alert"></p>
+<button type="button" class="reset-btn" id="reset">Reset calculator</button>
+</div>
+<div class="calc-results" aria-live="polite">
+<h2>What your 8% should be</h2>
+<div class="safe-box" style="margin-top:0">
+<div>8% holiday pay this pay period</div>
+<div class="amount" id="rEight">$60.00</div>
+<div class="note" id="rWhy">8% of $750.00 gross pay, added on top — not taken out of it.</div>
+</div>
+<div class="result-row"><span>Gross pay before 8%</span><strong id="rGross">$750.00</strong></div>
+<div class="result-row"><span>8% pay-as-you-go holiday pay</span><strong id="rEight2">$60.00</strong></div>
+<div class="result-row"><span>Total gross pay</span><strong id="rTotal">$810.00</strong></div>
+<div class="result-row" id="rowHourly"><span>Effective hourly rate incl. 8%</span><strong id="rHourly">$27.00/hr</strong></div>
+<div class="result-row"><span>Annual estimate — 8% holiday pay</span><strong id="rAnnualEight">$1,560.00</strong></div>
+<div class="result-row"><span>Annual estimate — total gross pay</span><strong id="rAnnualTotal">$21,060.00</strong></div>
+<div class="ok-box" id="rVerdict">Enter your payslip 8% line to check it against the correct amount.</div>
+<p class="note">Annual estimate assumes the same pay every period (26 fortnightly pays); irregular casual hours will differ. Rules checked against Employment New Zealand guidance on 24 December 2026. General information, not employment or legal advice.</p>
+</div>
+</section>
+
+<article class="content-section">
+<h2>How casual 8% holiday pay works in New Zealand</h2>
+<p>Every employee is entitled to 4 weeks of paid annual holidays after 12 months of continuous employment. <strong>Pay-as-you-go</strong> is the exception: instead of accruing those 4 weeks, the employee is paid <strong>at least 8% of gross earnings on top of each pay</strong>. Because the holiday money arrives with every pay, there is no paid time off for annual holidays later — the 8% is the holiday pay, paid early in small pieces.</p>
+<p>Employment New Zealand's calculation has three steps:</p>
+<ol>
+<li>Take gross earnings for the pay period — all payments the employment agreement requires for that period, including overtime at its higher rate.</li>
+<li>Multiply by 0.08. That is the minimum holiday pay amount; an employer may pay more, never less.</li>
+<li>Add it to gross earnings to get total gross pay. PAYE, ACC levy, KiwiSaver and student loan deductions are then worked out on the total, because the 8% is gross income like the rest of the pay.</li>
+</ol>
+
+<h2>When 8% pay-as-you-go is allowed — and when it is not</h2>
+<p>Section 28 of the Holidays Act 2003 allows pay-as-you-go only when <strong>all</strong> of these conditions are met:</p>
+<table>
+<tr><th>Condition</th><th>What it means</th></tr>
+<tr><td>Qualifying work situation</td><td>Either the work is so irregular or intermittent that giving 4 weeks of annual holidays is <em>impracticable</em> — impossible in practice, not just inconvenient, because the employer cannot work out what a &ldquo;week&rdquo; is or does not know if or when the person will next work — or the employee is on a genuine fixed-term agreement of less than 12 months, with the genuine reason recorded in the agreement.</td></tr>
+<tr><td>Agreed in writing</td><td>The employee has agreed to pay-as-you-go in their employment agreement.</td></tr>
+<tr><td>Identifiable amount</td><td>The 8% is an identifiable component of pay. Good practice is a separate amount in the agreement, a separate line on the payslip, and a different pay code in payroll.</td></tr>
+<tr><td>At least 8%</td><td>Calculated on gross earnings for the period. More is allowed; less is not.</td></tr>
+</table>
+<p>Signs of genuinely irregular or intermittent work include no guaranteed hours, no regular work pattern, no expectation of ongoing employment, and significant periods without work. Someone with no guaranteed hours who still works regularly and continuously will probably <em>not</em> qualify — what counts is the actual work pattern, not the word &ldquo;casual&rdquo; in the agreement. Permanent employees and regular part-timers cannot be paid 8% instead of accruing leave, even if they ask for it.</p>
+<p>Fixed-term employees under 12 months have one extra option: instead of 8% each pay period, they can agree to 8% of total gross earnings paid out at the end of the fixed term. If a fixed term of 12 months or more, or one without a genuine reason, is paid pay-as-you-go, that is not allowed.</p>
+
+<h2>Worked example: checking a fortnightly payslip</h2>
+<p>The default figures above are this case: a casual paid fortnightly, $25 an hour, 30 hours in the fortnight, 8% shown separately and agreed in the agreement.</p>
+<table>
+<tr><th>Item</th><th>Amount</th><th>Why</th></tr>
+<tr><td>Gross pay</td><td>$750</td><td>30 hours &times; $25</td></tr>
+<tr><td>8% holiday pay</td><td>$60</td><td>$750 &times; 0.08 — this is the separate payslip line to look for</td></tr>
+<tr><td>Total gross pay</td><td>$810</td><td>$750 + $60, before PAYE and other deductions</td></tr>
+<tr><td>Effective hourly rate</td><td>$27/hr</td><td>$25 &times; 1.08</td></tr>
+<tr><td>Annual estimate</td><td>$1,560 holiday pay; $21,060 total</td><td>Same fortnight repeated 26 times — a guide only for irregular hours</td></tr>
+</table>
+<p>Now suppose the payslip holiday line says $45 instead of $60. That is $15 short this fortnight — about $390 over a year of identical fortnights — and the checker above reports exactly that shortfall when you enter the payslip amount. If there is no separate line at all and the total is just $750, the full $60 is missing or hidden inside the rate, which does not meet the identifiable-amount rule either way.</p>
+
+<h2>How to check your own payslip in four steps</h2>
+<ol>
+<li><strong>Find gross pay before the 8%.</strong> Hours &times; rate, plus overtime and other gross payments for the period. If your payslip only shows one combined figure, ask for the breakdown — you can request your wage and time records and holiday and leave records.</li>
+<li><strong>Multiply by 0.08.</strong> Compare with the holiday pay line. A few cents of rounding is normal; a line that is exactly 8% of the <em>total including</em> holiday pay, or 8% of net pay, is a common payroll error and will be short.</li>
+<li><strong>Check it is separate and agreed.</strong> Look for the identifiable amount on the payslip and the pay-as-you-go clause in your employment agreement.</li>
+<li><strong>Check you still qualify.</strong> If your shifts have settled into a regular roster, pay-as-you-go may no longer fit. Employers should review arrangements regularly; when work becomes regular or ongoing, the agreement should move to 4 weeks of annual holidays and the 8% should stop, with entitlement worked out under Employment NZ's transition options.</li>
+</ol>
+<p>If the amount is short or the conditions are not met, raise it with your employer first and ask them to show the calculation. Employment New Zealand's service centre (0800 20 90 20) can explain your rights, and a labour inspector can look into underpayment.</p>
+
+<h2>Methodology and rules used</h2>
+<p>Method and conditions checked against Employment New Zealand's &ldquo;Pay-as-you-go annual holiday payments&rdquo; guidance and section 28 of the Holidays Act 2003 on 24 December 2026:</p>
+<ul>
+<li><strong>Amount:</strong> 8% of gross earnings for the pay period, added on top of gross pay. The annual estimate multiplies one period by 52 (weekly), 26 (fortnightly), 13 (four-weekly) or 12 (monthly) pays.</li>
+<li><strong>Shortfall check:</strong> your payslip 8% line compared with the correct 8% amount; shortfalls under 1 cent are treated as rounding. If no separate line is shown, the checker treats the full 8% as missing or unidentifiable and says so.</li>
+<li><strong>Eligibility flags:</strong> the verdict warns when the 8% is not shown separately or was not agreed in the agreement, because both are section 28 conditions. It cannot judge whether your actual work pattern is irregular enough — that depends on your real roster history.</li>
+</ul>
+
+<h2>Limitations — what this checker does not cover</h2>
+<ul>
+<li><strong>Not a legal determination:</strong> whether pay-as-you-go is lawful for you depends on your actual work pattern, agreement wording and history. This tool flags the common problems; Employment NZ or an employment adviser can confirm your position.</li>
+<li><strong>Annual holidays only:</strong> the 8% replaces the 4 weeks of annual holidays, not public holidays or sick, bereavement and family violence leave, which have their own qualifying tests.</li>
+<li><strong>Final pay differs:</strong> when a job ends before 12 months, or part-way through a leave year, final pay includes 8% of gross earnings since the start or last anniversary, less holiday pay already paid. Use our <a href="/final-pay-calculator-nz">Final Pay Calculator NZ</a> for that.</li>
+<li><strong>Gross figures only:</strong> results are before PAYE, ACC levy, KiwiSaver and student loan. The 8% increases your taxable gross pay, so the take-home increase is less than the 8% amount.</li>
+<li><strong>Annual estimate is illustrative:</strong> casual hours vary, so treat the yearly figure as &ldquo;if every period looked like this one&rdquo;, not a promise.</li>
+</ul>
+<p>This tool is general information, not employment or legal advice. Confirm the rules with <a href="https://www.employment.govt.nz/pay-and-hours/pay-and-wages/leave-and-holiday-pay/pay-as-you-go-annual-holiday-payments" rel="noopener">Employment New Zealand's pay-as-you-go guidance</a>.</p>
+
+<h2>Common 8% holiday pay mistakes</h2>
+<h3>Rolling the 8% into the hourly rate</h3>
+<p>&ldquo;$27 an hour including holiday pay&rdquo; with no separate amount does not meet the identifiable-component rule, and makes it impossible to check the maths. The base rate and the 8% should be identifiable in the agreement and pay records.</p>
+<h3>Paying 8% to regular staff as a shortcut</h3>
+<p>A part-timer rostered the same shifts every week is not irregular or intermittent, whatever their agreement calls them. If 8% was incorrectly paid and employment continues 12 months or more, the employee becomes entitled to 4 weeks of paid annual holidays despite the 8% already paid — the employer can end up paying twice.</p>
+<h3>Working out 8% on net pay or on the total</h3>
+<p>Eight percent of take-home pay, or 8% backed out of a combined total, both underpay. The base is gross earnings for the period before the 8% is added: gross &times; 0.08, then add.</p>
+<h3>Forgetting overtime in gross earnings</h3>
+<p>Overtime paid at time-and-a-half is part of gross earnings, so the 8% applies to it too. Checking only base hours &times; base rate understates what the line should be in a busy period.</p>
+<h3>Assuming the 8% covers sick leave and public holidays</h3>
+<p>It does not. Pay-as-you-go is instead of annual holidays only; other leave entitlements still apply once their tests are met.</p>
+<h3>Never reviewing a casual who became regular</h3>
+<p>Casual arrangements drift. When shifts become predictable and ongoing, the arrangement should be reviewed and moved to normal annual holidays — leaving the 8% running is how the double-payment problem above starts.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Do casual workers get holiday pay in New Zealand?</h3><p>Yes. Where work is so irregular or intermittent that 4 weeks of annual holidays is impracticable, at least 8% of gross earnings can be paid on top of each pay instead, if agreed in the employment agreement. A casual label alone does not qualify.</p></div>
+<div class="faq-item"><h3>How is 8% holiday pay calculated?</h3><p>Gross earnings for the period &times; 0.08, added to gross pay. Thirty hours at $25 is $750 gross, $60 holiday pay, $810 total. Overtime counts in gross earnings.</p></div>
+<div class="faq-item"><h3>Can an employer pay 8% instead of annual leave in NZ?</h3><p>Only for genuinely irregular/intermittent work where 4 weeks is impracticable, or a genuine fixed term under 12 months — agreed in writing, at least 8%, and identifiable in pay. Regular and permanent staff must accrue leave.</p></div>
+<div class="faq-item"><h3>What if the 8% is not shown separately on my payslip?</h3><p>It must be an identifiable component of pay; a separate payslip line is good practice. If it is hidden in the hourly rate, ask your employer to show the calculation — you can request wage, time and holiday records.</p></div>
+<div class="faq-item"><h3>Is 8% holiday pay included in the hourly rate?</h3><p>It should be on top: $25/hr plus 8% is $27/hr total, with the $2 identifiable. If a rate &ldquo;includes holiday pay&rdquo;, check the agreement and payslip for the separate component.</p></div>
+<div class="faq-item"><h3>What happens if 8% was paid when it should not have been?</h3><p>If the section 28 conditions do not apply and employment has continued 12 months or more, the employee becomes entitled to 4 weeks of paid annual holidays despite the 8% payments already made.</p></div>
+<div class="faq-item"><h3>Does 8% holiday pay replace sick leave and public holidays?</h3><p>No — it is instead of the 4 weeks of annual holidays only. Public holidays and sick, bereavement and family violence leave are separate entitlements.</p></div>
+
+<h2>More free NZ tools</h2>
+<ul>
+<li><a href="/contractor-tax-set-aside-calculator-nz">Contractor Tax Set-Aside Calculator NZ</a> — split an invoice into GST, tax, ACC and safe-to-spend</li>
+<li><a href="/final-pay-calculator-nz">Final Pay Calculator NZ</a> — unused leave, notice pay and 8% holiday pay when a job ends</li>
+<li><a href="/hourly-to-salary-calculator-nz">Hourly to Salary Calculator NZ</a> — convert hourly rates and salaries both ways</li>
+<li><a href="/second-job-tax-code-calculator-nz">Second Job Tax Code Calculator NZ</a> — SB, S, SH, ST or SA from your total income</li>
+<li><a href="/bonus-tax-calculator-nz">Bonus Tax Calculator NZ</a> — PAYE on a bonus using IRD's extra pay method</li>
+<li><a href="/gst-calculator-nz">GST Calculator NZ</a> — add or remove 15% GST</li>
+<li><a href="/reverse-gst-calculator-nz">Reverse GST Calculator NZ</a> — find the GST inside a total</li>
+<li><a href="/#estimator">Website Cost Calculator NZ</a> — estimate a website budget</li>
+<li><a href="/">Websol home</a> — web design and SEO services for NZ businesses</li>
+</ul>
+</article>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a href="index.html" class="footer-logo"><img src="assets/images/logo-white.png" alt="WEBSOL Digital Solutions Logo"></a>
+<p class="footer-tagline">WEBSOL Digital Solutions provides high-performance web development, technical search optimization, and transparent online calculation tools for New Zealand businesses.</p>
+</div>
+<div class="footer-col"><h4>Services</h4><ul class="footer-links">
+<li><a href="web-development-projects.html">Web Development Projects</a></li>
+<li><a href="local-seo-services-new-zealand.html">SEO Services</a></li>
+<li><a href="local-seo-services-new-zealand.html#local-seo">Local SEO</a></li>
+</ul></div>
+<div class="footer-col"><h4>Free Tools</h4><ul class="footer-links">
+<li><a href="index.html#estimator">Website Cost Calculator NZ</a></li>
+<li><a href="/gst-calculator-nz">GST Calculator NZ</a></li>
+<li><a href="/reverse-gst-calculator-nz">Reverse GST Calculator NZ</a></li>
+<li><a href="/contractor-tax-set-aside-calculator-nz">Contractor Tax Set-Aside Calculator NZ</a></li>
+<li><a href="/final-pay-calculator-nz">Final Pay Calculator NZ</a></li>
+<li><a href="/hourly-to-salary-calculator-nz">Hourly to Salary Calculator NZ</a></li>
+<li><a href="/second-job-tax-code-calculator-nz">Second Job Tax Code Calculator NZ</a></li>
+<li><a href="/bonus-tax-calculator-nz">Bonus Tax Calculator NZ</a></li>
+<li><a href="/casual-holiday-pay-calculator-nz">Casual Holiday Pay Calculator NZ</a></li>
+</ul></div>
+<div class="footer-col"><h4>Company</h4><ul class="footer-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+<li><a href="terms-of-service.html">Terms of Services</a></li>
+<li><a href="disclaimer.html">Disclaimer</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><div class="footer-bottom-inner" style="justify-content:center;text-align:center;"><div>© 2026 WEBSOL DIGITAL SOLUTIONS. All rights reserved.</div></div></div>
+</div>
+</footer>
+<script>
+(function(){
+var mode="hourly", shown=true, agree="yes";
+var $=function(id){return document.getElementById(id)};
+var fmt=function(n){return "$"+n.toLocaleString("en-NZ",{minimumFractionDigits:2,maximumFractionDigits:2})};
+var periods={weekly:52,fortnightly:26,fourweekly:13,monthly:12};
+var periodName={weekly:"week",fortnightly:"fortnight",fourweekly:"4 weeks",monthly:"month"};
+function calc(){
+ var rate=parseFloat($("rate").value), hours=parseFloat($("hours").value), grossIn=parseFloat($("gross").value);
+ var slipRaw=$("payslipAmount").value.trim(), slip=parseFloat(slipRaw);
+ var freq=$("frequency").value, p=periods[freq];
+ var err="", gross=0;
+ if(mode==="hourly"){
+  if(isNaN(rate)||rate<=0)err="Enter your hourly rate before the 8% (more than $0).";
+  else if(isNaN(hours)||hours<=0)err="Enter the hours you worked this pay period (more than 0).";
+  else if(rate>10000||hours>744)err="Those figures look too large — check the rate and hours for one pay period.";
+  else gross=rate*hours;
+ }else{
+  if(isNaN(grossIn)||grossIn<=0)err="Enter gross pay for the period, before the 8% (more than $0).";
+  else if(grossIn>1000000)err="That gross pay looks too large for one pay period — check the figure.";
+  else gross=grossIn;
+ }
+ if(!err&&shown&&slipRaw!==""&&(isNaN(slip)||slip<0))err="Payslip 8% amount must be $0 or more, or leave it blank.";
+ if(!err&&shown&&slipRaw!==""&&slip>1000000)err="That payslip amount looks too large — check the figure.";
+ $("error").textContent=err;
+ if(err){
+  ["rGross","rEight2","rTotal","rHourly","rAnnualEight","rAnnualTotal"].forEach(function(id){$(id).textContent="—"});
+  $("rEight").textContent="—";
+  $("rWhy").textContent="Fix the input above to see your 8% amount.";
+  var v=$("rVerdict");v.className="warn-box";v.textContent="No check yet — correct the input on the left.";
+  return;
+ }
+ var eight=gross*0.08, total=gross+eight;
+ $("rEight").textContent=fmt(eight);
+ $("rWhy").textContent="8% of "+fmt(gross)+" gross pay, added on top — not taken out of it.";
+ $("rGross").textContent=fmt(gross);
+ $("rEight2").textContent=fmt(eight);
+ $("rTotal").textContent=fmt(total);
+ $("rowHourly").hidden=mode!=="hourly";
+ if(mode==="hourly")$("rHourly").textContent=fmt(rate*1.08)+"/hr";
+ $("rAnnualEight").textContent=fmt(eight*p);
+ $("rAnnualTotal").textContent=fmt(total*p);
+ var msgs=[], bad=false;
+ if(!shown){
+  bad=true;
+  msgs.push("Underpaid or unidentifiable: no separate 8% line means either "+fmt(eight)+" this "+periodName[freq]+" ("+fmt(eight*p)+" a year at this pace) is missing, or it is hidden inside your rate — which does not meet the identifiable-amount rule. Ask your employer to show the calculation.");
+ }else if(slipRaw!==""){
+  var diff=eight-slip;
+  if(diff>0.01){
+   bad=true;
+   msgs.push("Short: your payslip line is "+fmt(diff)+" less than the correct "+fmt(eight)+" this "+periodName[freq]+" — about "+fmt(diff*p)+" a year if every period is the same. Raise it with your employer and ask how they calculated it.");
+  }else if(diff<-0.01){
+   msgs.push("Your payslip line is "+fmt(-diff)+" more than the 8% minimum ("+fmt(eight)+"). Paying more than 8% is allowed — no shortfall on the amount.");
+  }else{
+   msgs.push("Amount looks right: your payslip line matches the correct 8% of "+fmt(eight)+" for this "+periodName[freq]+".");
+  }
+ }else{
+  msgs.push("Your separate payslip line should read "+fmt(eight)+" this "+periodName[freq]+". Enter the actual line above to check for a shortfall.");
+ }
+ if(agree==="no"){
+  bad=true;
+  msgs.push("Not agreed in writing: pay-as-you-go must be agreed in your employment agreement. Without that, the arrangement does not meet section 28, whatever the amount.");
+ }else if(agree==="unsure"){
+  msgs.push("Check your employment agreement for a pay-as-you-go clause — the 8% arrangement must be agreed there in writing.");
+ }
+ if($("empType").value==="casual"){
+  msgs.push("Casual check: 8% is only allowed if your work is so irregular or intermittent that 4 weeks of annual holidays is impracticable. A regular roster under a casual label does not qualify.");
+ }else{
+  msgs.push("Fixed-term check: the term must be genuinely less than 12 months with the reason recorded; 8% each pay or 8% of total gross at the end of the term are the two agreed options.");
+ }
+ var verdict=$("rVerdict");
+ verdict.className=bad?"warn-box":"ok-box";
+ verdict.textContent=msgs.join(" ");
+}
+function press(ids,active){ids.forEach(function(id){$(id).setAttribute("aria-pressed",id===active?"true":"false");});}
+function setMode(m){mode=m;press(["modeHourly","modeGross"],m==="hourly"?"modeHourly":"modeGross");$("hourlyFields").hidden=m!=="hourly";$("grossFields").hidden=m!=="gross";calc();}
+function setShown(v){shown=v;press(["shownYes","shownNo"],v?"shownYes":"shownNo");$("payslipField").hidden=!v;calc();}
+function setAgree(v){agree=v;press(["agreeYes","agreeNo","agreeUnsure"],v==="yes"?"agreeYes":v==="no"?"agreeNo":"agreeUnsure");calc();}
+$("modeHourly").addEventListener("click",function(){setMode("hourly");});
+$("modeGross").addEventListener("click",function(){setMode("gross");});
+$("shownYes").addEventListener("click",function(){setShown(true);});
+$("shownNo").addEventListener("click",function(){setShown(false);});
+$("agreeYes").addEventListener("click",function(){setAgree("yes");});
+$("agreeNo").addEventListener("click",function(){setAgree("no");});
+$("agreeUnsure").addEventListener("click",function(){setAgree("unsure");});
+["rate","hours","gross","payslipAmount"].forEach(function(id){$(id).addEventListener("input",calc);});
+["frequency","empType"].forEach(function(id){$(id).addEventListener("change",calc);});
+$("reset").addEventListener("click",function(){
+ $("rate").value=25;$("hours").value=30;$("gross").value=750;$("frequency").value="fortnightly";
+ $("empType").value="casual";$("payslipAmount").value="";
+ mode="hourly";shown=true;agree="yes";
+ press(["modeHourly","modeGross"],"modeHourly");press(["shownYes","shownNo"],"shownYes");press(["agreeYes","agreeNo","agreeUnsure"],"agreeYes");
+ $("hourlyFields").hidden=false;$("grossFields").hidden=true;$("payslipField").hidden=false;
+ calc();
+});
+var toggle=document.querySelector(".mobile-toggle"),nav=document.querySelector(".main-nav");
+if(toggle&&nav){toggle.addEventListener("click",function(){var open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",open?"true":"false");});}
+calc();
+})();
+</script>
+</body>
+</html>
