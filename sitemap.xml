@@ -24,6 +24,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- Contractor Tax Set-Aside Calculator NZ (Free Tools) -->
+  <url>
+    <loc>https://websol.nz/contractor-tax-set-aside-calculator-nz</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Web Development Projects -->
   <url>
     <loc>https://websol.nz/web-development-projects</loc>
@@ -87,4 +95,5 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+
 </urlset>

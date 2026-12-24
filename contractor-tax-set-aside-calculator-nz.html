@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contractor Tax Set-Aside Calculator NZ 2026/27 (Free)</title>
+<meta name="description" content="Free NZ contractor tax set-aside calculator: from one invoice, work out GST, income tax, ACC levy and student loan to put aside, plus your safe-to-spend amount. 2026/27 IRD rates.">
+<meta name="theme-color" content="#0B132B">
+<link rel="canonical" href="https://websol.nz/contractor-tax-set-aside-calculator-nz">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_NZ">
+<meta property="og:site_name" content="Websol Digital Solutions">
+<meta property="og:title" content="Contractor Tax Set-Aside Calculator NZ 2026/27 (Free)">
+<meta property="og:description" content="From one invoice, work out GST, income tax, ACC and student loan to set aside, plus what is safe to spend. Uses 2026/27 IRD rates.">
+<meta property="og:url" content="https://websol.nz/contractor-tax-set-aside-calculator-nz">
+<meta property="og:image" content="https://websol.nz/assets/images/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contractor Tax Set-Aside Calculator NZ 2026/27 (Free)">
+<meta name="twitter:description" content="From one invoice, work out GST, income tax, ACC and student loan to set aside, plus what is safe to spend.">
+<meta name="twitter:image" content="https://websol.nz/assets/images/logo.png">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="shortcut icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://websol.nz/contractor-tax-set-aside-calculator-nz#app","name":"Contractor Tax Set-Aside Calculator NZ","url":"https://websol.nz/contractor-tax-set-aside-calculator-nz","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"en-NZ","dateModified":"2026-12-24","offers":{"@type":"Offer","price":"0","priceCurrency":"NZD"},"description":"Work out how much of a contractor invoice to set aside for GST, income tax, ACC earners' levy and student loan repayments in New Zealand, and what is safe to spend."},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://websol.nz/"},{"@type":"ListItem","position":2,"name":"Contractor Tax Set-Aside Calculator NZ","item":"https://websol.nz/contractor-tax-set-aside-calculator-nz"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much tax should a contractor set aside in NZ?","acceptedAnswer":{"@type":"Answer","text":"It depends on your annual profit. As a guide, many NZ contractors set aside the GST portion first (3/23 of a GST-inclusive payment), then roughly 15% to 30% of the profit portion for income tax and the ACC earners' levy, plus 12% of income over $24,128 if they have a student loan. This calculator works out your exact split from your expected annual income."}},
+{"@type":"Question","name":"Do I set aside GST on top of income tax?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you are GST-registered, GST is never your money: 3/23 of every GST-inclusive payment belongs to Inland Revenue. Set that aside first, then work out income tax, ACC and student loan on what is left after expenses."}},
+{"@type":"Question","name":"What income tax rates does this calculator use?","acceptedAnswer":{"@type":"Answer","text":"The 2026/27 individual rates: 10.5% up to $15,600, 17.5% from $15,601 to $53,500, 30% from $53,501 to $78,100, 33% from $78,101 to $180,000 and 39% above $180,000. Your expected annual profit is taxed slice by slice, then spread evenly across each invoice."}},
+{"@type":"Question","name":"Does it include the ACC work levy?","acceptedAnswer":{"@type":"Answer","text":"No. It includes the ACC earners' levy of $1.75 per $100 of earnings (1.75%, capped at $156,641 of earnings for 2026/27). The ACC work levy depends on your industry classification, so check your ACC invoice and allow extra for it, especially in trades and other higher-risk work."}},
+{"@type":"Question","name":"How is the student loan amount worked out?","acceptedAnswer":{"@type":"Answer","text":"Student loan repayments are 12% of income over the $24,128 annual repayment threshold. The calculator works out that annual amount from your expected income and spreads it across each invoice's profit portion."}},
+{"@type":"Question","name":"What if I am not GST-registered?","acceptedAnswer":{"@type":"Answer","text":"Choose No and no GST is taken out. Remember you must register for GST once your turnover passes $60,000 in any 12-month period, so if you are close to that level, plan for GST to start coming out of your invoices."}},
+{"@type":"Question","name":"Is the safe-to-spend amount my pay?","acceptedAnswer":{"@type":"Answer","text":"It is an estimate of what is left from this invoice after GST, your expenses allowance, income tax, ACC earners' levy and student loan. It does not include KiwiSaver, the ACC work levy, provisional tax timing or other income, so treat it as a budgeting guide, not a tax return."}}
+]}
+]}
+</script>
+<style>
+.tool-wrap{max-width:1080px;margin:0 auto;padding:24px 16px 56px}
+.tool-hero{padding:28px 0 8px}
+.tool-hero h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:8px 0 12px}
+.tool-hero p{max-width:760px;font-size:17px;line-height:1.6}
+.breadcrumbs-wrap{font-size:14px;margin-top:18px}
+.calc-card{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #d9e1ee;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 12px 34px rgba(11,19,43,.08);margin:22px 0 36px}
+.calc-inputs,.calc-results{padding:26px}
+.calc-results{background:#0B132B;color:#fff}
+.calc-card h2{font-size:21px;margin:0 0 18px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:7px}
+.field small{display:block;color:#5b6b82;margin-top:5px;line-height:1.45}
+.field input[type=number]{width:100%;box-sizing:border-box;padding:13px 14px;border:1.5px solid #c4d0e2;border-radius:10px;font-size:17px}
+.field input:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563eb}
+.toggle{display:flex;gap:8px}
+.toggle button{flex:1;padding:12px;border:1.5px solid #c4d0e2;background:#f4f7fc;border-radius:10px;font-weight:700;cursor:pointer;font-size:16px}
+.toggle button[aria-pressed=true]{background:#2563eb;border-color:#2563eb;color:#fff}
+.error{color:#b42318;font-weight:600;min-height:22px;margin:4px 0 10px}
+.reset-btn{width:100%;padding:13px;border-radius:10px;border:1.5px solid #c4d0e2;background:#fff;font-weight:800;cursor:pointer;font-size:16px}
+.result-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:16px}
+.result-row strong{white-space:nowrap}
+.safe-box{margin-top:20px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px}
+.safe-box .amount{font-size:38px;font-weight:900;line-height:1.1}
+.note{font-size:14px;line-height:1.55;opacity:.88}
+.content-section{max-width:820px;line-height:1.7;font-size:16.5px}
+.content-section h2{font-size:27px;margin:36px 0 12px;line-height:1.25}
+.content-section h3{font-size:20px;margin:24px 0 8px}
+.content-section table{width:100%;border-collapse:collapse;margin:16px 0}
+.content-section th,.content-section td{border:1px solid #d9e1ee;padding:10px 12px;text-align:left}
+.content-section th{background:#f4f7fc}
+.faq-item{border:1px solid #d9e1ee;border-radius:12px;padding:16px 18px;margin:12px 0;background:#fff}
+.faq-item h3{margin-top:0}
+@media(max-width:820px){.calc-card{grid-template-columns:1fr}.calc-inputs,.calc-results{padding:20px}.safe-box .amount{font-size:32px}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="brand-logo" aria-label="WEBSOL Digital Solutions Home"><img src="assets/images/logo.png" alt="WEBSOL Digital Solutions Logo" class="brand-logo-img"></a>
+<nav class="main-nav" aria-label="Main Navigation"><ul class="nav-list">
+<li><a href="index.html" class="nav-link">Home</a></li>
+<li><a href="web-development-projects.html" class="nav-link">Web Development Projects</a></li>
+<li><a href="local-seo-services-new-zealand.html" class="nav-link">SEO Services</a></li>
+<li><a href="about.html" class="nav-link">About</a></li>
+<li><a href="contact.html" class="nav-link">Contact Us</a></li>
+</ul></nav>
+<div class="header-actions"><a href="index.html#estimator" class="btn btn-primary btn-sm">Cost Calculator</a></div>
+<button class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div>
+</header>
+<main class="tool-wrap">
+<nav class="breadcrumbs-wrap" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <span aria-current="page">Contractor Tax Set-Aside Calculator NZ</span></nav>
+<section class="tool-hero">
+<h1>Contractor Tax Set-Aside Calculator NZ</h1>
+<p><strong>Quick answer:</strong> enter one invoice payment and this free calculator splits it into GST, income tax, ACC levy and student loan to set aside — and the amount that is safe to spend. It uses 2026/27 New Zealand rates, checked 24 December 2026. Nothing you type leaves your device.</p>
+</section>
+
+<section class="calc-card" aria-label="Contractor tax set-aside calculator">
+<div class="calc-inputs">
+<h2>Your invoice</h2>
+<div class="field">
+<label for="invoice">Invoice amount received ($)</label>
+<input type="number" id="invoice" value="1150" min="0" step="any" inputmode="decimal">
+<small>The amount the client pays you. If you are GST-registered, enter the GST-inclusive total.</small>
+</div>
+<div class="field">
+<label>GST-registered?</label>
+<div class="toggle" role="group" aria-label="GST registered">
+<button type="button" id="gstYes" aria-pressed="true">Yes</button>
+<button type="button" id="gstNo" aria-pressed="false">No</button>
+</div>
+<small>Yes means 3/23 of the payment is GST for Inland Revenue.</small>
+</div>
+<div class="field">
+<label for="annual">Estimated annual profit ($)</label>
+<input type="number" id="annual" value="60000" min="0" step="any" inputmode="decimal">
+<small>Your expected self-employed profit for the tax year: income minus expenses, excluding GST. This sets your tax rate.</small>
+</div>
+<div class="field">
+<label for="expenses">Expenses on this job (%)</label>
+<input type="number" id="expenses" value="20" min="0" max="100" step="any" inputmode="decimal">
+<small>Share of the GST-exclusive amount you expect to spend on job costs, tools, fuel, software and similar.</small>
+</div>
+<div class="field">
+<label>Student loan?</label>
+<div class="toggle" role="group" aria-label="Student loan">
+<button type="button" id="slYes" aria-pressed="false">Yes</button>
+<button type="button" id="slNo" aria-pressed="true">No</button>
+</div>
+<small>Repayments are 12% of income over $24,128 a year.</small>
+</div>
+<p class="error" id="error" role="alert"></p>
+<button type="button" class="reset-btn" id="reset">Reset calculator</button>
+</div>
+<div class="calc-results" aria-live="polite">
+<h2>Set aside from this invoice</h2>
+<div class="result-row"><span>GST to set aside</span><strong id="rGst">$150.00</strong></div>
+<div class="result-row"><span>Income tax to set aside</span><strong id="rTax">$136.27</strong></div>
+<div class="result-row"><span>ACC earners' levy</span><strong id="rAcc">$14.00</strong></div>
+<div class="result-row"><span>Student loan</span><strong id="rSl">$0.00</strong></div>
+<div class="result-row"><span><strong>Total tax set-aside</strong></span><strong id="rTotal">$300.27</strong></div>
+<div class="result-row"><span>Expenses allowance (not tax)</span><strong id="rExp">$200.00</strong></div>
+<div class="safe-box">
+<div>Safe to spend from this invoice</div>
+<div class="amount" id="rSafe">$649.73</div>
+<div class="note" id="rPct">That is 56.5% of the payment. Move the set-aside amount to a separate account as soon as you are paid.</div>
+</div>
+<p class="note">Estimate only, for budgeting. It excludes the ACC work levy (industry-based), KiwiSaver and any other income. See limitations below.</p>
+</div>
+</section>
+
+<article class="content-section">
+<h2>How this contractor tax calculator works</h2>
+<p>When a client pays you, the whole payment is not yours. Part of it is GST you collected for Inland Revenue, part will go in income tax and ACC levies, and part may go to student loan repayments. This calculator takes one invoice at a time and splits it the way a careful contractor would on payday:</p>
+<ol>
+<li><strong>GST first.</strong> If you are GST-registered, 3/23 of the GST-inclusive payment is GST. On a $1,150 payment that is $150, leaving $1,000 that is actually your income. Our <a href="/gst-calculator-nz">GST Calculator NZ</a> and <a href="/reverse-gst-calculator-nz">Reverse GST Calculator NZ</a> show that split on any amount.</li>
+<li><strong>Expenses next.</strong> Your expenses percentage comes off the GST-exclusive amount, because tax is charged on profit, not turnover.</li>
+<li><strong>Then tax on the profit portion.</strong> Your estimated annual profit is taxed slice by slice at the 2026/27 rates to find your average (effective) tax rate. That rate is applied to this invoice's profit portion, so every invoice carries its fair share — no big surprise bill at year end.</li>
+<li><strong>ACC and student loan the same way.</strong> The ACC earners' levy (1.75% of earnings, capped at $156,641 for 2026/27) and student loan repayments (12% over $24,128) are worked out for the year, then spread across the invoice.</li>
+<li><strong>What is left is safe to spend.</strong> That is your pay from this job, before KiwiSaver or savings.</li>
+</ol>
+
+<h2>Worked example: a $1,150 invoice</h2>
+<p>Say you are GST-registered, expect $60,000 profit this year, spend about 20% on expenses and have no student loan. A client pays you $1,150 including GST:</p>
+<table>
+<tr><th>Part of the payment</th><th>Amount</th><th>Why</th></tr>
+<tr><td>GST to set aside</td><td>$150.00</td><td>3/23 of $1,150</td></tr>
+<tr><td>Expenses allowance</td><td>$200.00</td><td>20% of the $1,000 GST-exclusive amount</td></tr>
+<tr><td>Income tax to set aside</td><td>$136.27</td><td>Tax on $60,000 is $10,220.50, an average rate of 17.03%, applied to the $800 profit portion</td></tr>
+<tr><td>ACC earners' levy</td><td>$14.00</td><td>1.75% of the $800 profit portion</td></tr>
+<tr><td>Student loan</td><td>$0.00</td><td>None in this example</td></tr>
+<tr><td><strong>Safe to spend</strong></td><td><strong>$649.73</strong></td><td>What is left of the $1,150</td></tr>
+</table>
+<p>With a student loan, the same invoice would also set aside $57.40 for repayments (12% of income over $24,128, spread across the year), leaving $592.33 safe to spend. Try it above: switch Student loan to Yes.</p>
+
+<h2>Methodology and rates used</h2>
+<p>Rates are for the 2026/27 tax year (1 April 2026 to 31 March 2027), checked against Inland Revenue guidance on 24 December 2026:</p>
+<table>
+<tr><th>Taxable income</th><th>Income tax rate</th></tr>
+<tr><td>$0 to $15,600</td><td>10.5%</td></tr>
+<tr><td>$15,601 to $53,500</td><td>17.5%</td></tr>
+<tr><td>$53,501 to $78,100</td><td>30%</td></tr>
+<tr><td>$78,101 to $180,000</td><td>33%</td></tr>
+<tr><td>Over $180,000</td><td>39%</td></tr>
+</table>
+<ul>
+<li><strong>GST:</strong> 15%. The GST inside a GST-inclusive amount is 3/23 of the total.</li>
+<li><strong>ACC earners' levy:</strong> $1.75 per $100 of earnings (1.75%, GST-inclusive), on earnings up to $156,641, so the maximum is $2,741.22.</li>
+<li><strong>Student loan:</strong> 12% of income over the $24,128 annual repayment threshold.</li>
+<li><strong>Average-rate method:</strong> annual tax, ACC and student loan are each divided by your estimated annual profit to get an average rate, then applied to this invoice's profit portion. This smooths the set-aside across the year instead of charging your top marginal rate on every invoice.</li>
+</ul>
+
+<h2>Limitations — what this estimate does not cover</h2>
+<ul>
+<li><strong>ACC work levy:</strong> self-employed people also pay an ACC work levy based on industry classification, plus the Working Safer levy. That can be small for desk work and much larger for trades. Check your ACC invoice and set extra aside for it.</li>
+<li><strong>Other income:</strong> if you also have wages, rental income or a partner's income affecting credits, your real tax rate on contracting profit may be higher than this estimate.</li>
+<li><strong>Tax credits:</strong> the independent earner tax credit and Working for Families are not included.</li>
+<li><strong>KiwiSaver:</strong> voluntary for contractors, so it is not deducted. Many contractors add 3% to 4% of profit on top.</li>
+<li><strong>Provisional tax timing:</strong> if your residual income tax is over $5,000, you will generally pay provisional tax during the following year in instalments. Setting money aside per invoice is exactly how you stay ready for those dates.</li>
+<li><strong>Expenses are an estimate:</strong> if your real expenses are lower than the percentage you enter, your profit — and tax — will be higher.</li>
+</ul>
+<p>This tool is general information for budgeting, not tax advice. For your own situation, check <a href="https://www.ird.govt.nz/" rel="noopener">ird.govt.nz</a> or talk to a tax agent.</p>
+
+<h2>Common contractor tax mistakes</h2>
+<h3>Spending the GST</h3>
+<p>The most common trap: a $1,150 payment lands, it all gets spent, then the GST return arrives. GST was never your money — move 3/23 out the day you are paid.</p>
+<h3>Setting aside a flat 20% no matter what</h3>
+<p>A flat percentage is too much at low profit and far too little once profit passes $53,500 (30% bracket) or $78,100 (33%), especially with a student loan adding 12%. Base the percentage on your expected annual profit instead.</p>
+<h3>Forgetting ACC is billed separately</h3>
+<p>ACC invoices self-employed people directly, after the tax year. If nothing was set aside, that bill lands on top of income tax.</p>
+<h3>Only thinking about tax at year end</h3>
+<p>Contractors who set aside per invoice rarely get a shock bill. Contractors who wait until March usually do.</p>
+<h3>Ignoring the $60,000 GST threshold</h3>
+<p>Once turnover passes $60,000 in 12 months you must register for GST and start charging 15%. Prices and cash flow need to change before you cross it, not after.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How much tax should a contractor set aside in NZ?</h3><p>It depends on your annual profit. As a guide, set aside the GST portion first (3/23 of a GST-inclusive payment), then roughly 15% to 30% of the profit portion for income tax and the ACC earners' levy, plus 12% of income over $24,128 if you have a student loan. The calculator above works out your exact split.</p></div>
+<div class="faq-item"><h3>Do I set aside GST on top of income tax?</h3><p>Yes. GST is collected for Inland Revenue and is never your income. Set 3/23 of every GST-inclusive payment aside first, then work out income tax, ACC and student loan on what is left after expenses.</p></div>
+<div class="faq-item"><h3>What income tax rates does this calculator use?</h3><p>The 2026/27 individual rates: 10.5% up to $15,600, 17.5% to $53,500, 30% to $78,100, 33% to $180,000 and 39% above that. Your annual profit is taxed slice by slice, then spread evenly across each invoice.</p></div>
+<div class="faq-item"><h3>Does it include the ACC work levy?</h3><p>No — it includes the ACC earners' levy of 1.75% (capped at $156,641 of earnings). The work levy depends on your industry, so check your ACC invoice and allow extra, especially in trades.</p></div>
+<div class="faq-item"><h3>How is the student loan amount worked out?</h3><p>Repayments are 12% of income over $24,128 a year. The calculator finds that annual amount from your expected profit and spreads it across each invoice's profit portion.</p></div>
+<div class="faq-item"><h3>What if I am not GST-registered?</h3><p>Choose No and no GST comes out. But you must register once turnover passes $60,000 in any 12 months, so plan ahead if you are close.</p></div>
+<div class="faq-item"><h3>Is the safe-to-spend amount my pay?</h3><p>It is an estimate of what is left after GST, expenses, income tax, ACC earners' levy and student loan. KiwiSaver, the ACC work levy and other income are not included, so treat it as a budgeting guide.</p></div>
+
+<h2>More free NZ tools</h2>
+<ul>
+<li><a href="/gst-calculator-nz">GST Calculator NZ</a> — add or remove 15% GST</li>
+<li><a href="/reverse-gst-calculator-nz">Reverse GST Calculator NZ</a> — find the GST inside a total</li>
+<li><a href="/#estimator">Website Cost Calculator NZ</a> — estimate a website budget</li>
+<li><a href="/">Websol home</a> — web design and SEO services for NZ businesses</li>
+</ul>
+</article>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a href="index.html" class="footer-logo"><img src="assets/images/logo-white.png" alt="WEBSOL Digital Solutions Logo"></a>
+<p class="footer-tagline">WEBSOL Digital Solutions provides high-performance web development, technical search optimization, and transparent online calculation tools for New Zealand businesses.</p>
+</div>
+<div class="footer-col"><h4>Services</h4><ul class="footer-links">
+<li><a href="web-development-projects.html">Web Development Projects</a></li>
+<li><a href="local-seo-services-new-zealand.html">SEO Services</a></li>
+<li><a href="local-seo-services-new-zealand.html#local-seo">Local SEO</a></li>
+</ul></div>
+<div class="footer-col"><h4>Free Tools</h4><ul class="footer-links">
+<li><a href="index.html#estimator">Website Cost Calculator NZ</a></li>
+<li><a href="/gst-calculator-nz">GST Calculator NZ</a></li>
+<li><a href="/reverse-gst-calculator-nz">Reverse GST Calculator NZ</a></li>
+<li><a href="/contractor-tax-set-aside-calculator-nz">Contractor Tax Set-Aside Calculator NZ</a></li>
+</ul></div>
+<div class="footer-col"><h4>Company</h4><ul class="footer-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+<li><a href="terms-of-service.html">Terms of Services</a></li>
+<li><a href="disclaimer.html">Disclaimer</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><div class="footer-bottom-inner" style="justify-content:center;text-align:center;"><div>© 2026 WEBSOL DIGITAL SOLUTIONS. All rights reserved.</div></div></div>
+</div>
+</footer>
+<script>
+(function(){
+var gst=true, sl=false;
+var $=function(id){return document.getElementById(id)};
+var fmt=function(n){return "$"+n.toLocaleString("en-NZ",{minimumFractionDigits:2,maximumFractionDigits:2})};
+function incomeTax(a){
+ var bands=[[15600,.105],[53500,.175],[78100,.30],[180000,.33],[Infinity,.39]],prev=0,tax=0;
+ for(var i=0;i<bands.length;i++){if(a>prev){tax+=(Math.min(a,bands[i][0])-prev)*bands[i][1];prev=bands[i][0];}}
+ return tax;
+}
+function calc(){
+ var invoice=parseFloat($("invoice").value), annual=parseFloat($("annual").value), expPct=parseFloat($("expenses").value);
+ var err="";
+ if(isNaN(invoice)||invoice<0)err="Enter an invoice amount of $0 or more.";
+ else if(isNaN(annual)||annual<=0)err="Enter your estimated annual profit (more than $0) so we can work out your tax rate.";
+ else if(isNaN(expPct)||expPct<0||expPct>100)err="Expenses must be between 0% and 100%.";
+ $("error").textContent=err;
+ if(err){["rGst","rTax","rAcc","rSl","rTotal","rExp","rSafe"].forEach(function(id){$(id).textContent="—"});$("rPct").textContent="Fix the highlighted input to see your split.";return;}
+ var gstAmt=gst?invoice*3/23:0;
+ var exGst=invoice-gstAmt;
+ var expenses=exGst*expPct/100;
+ var profit=exGst-expenses;
+ var tax=incomeTax(annual)/annual*profit;
+ var acc=Math.min(annual,156641)*0.0175/annual*profit;
+ var slAmt=sl?Math.max(0,annual-24128)*0.12/annual*profit:0;
+ var total=gstAmt+tax+acc+slAmt;
+ var safe=invoice-total-expenses;
+ $("rGst").textContent=fmt(gstAmt);
+ $("rTax").textContent=fmt(tax);
+ $("rAcc").textContent=fmt(acc);
+ $("rSl").textContent=fmt(slAmt);
+ $("rTotal").textContent=fmt(total);
+ $("rExp").textContent=fmt(expenses);
+ $("rSafe").textContent=fmt(safe);
+ var pct=invoice>0?(safe/invoice*100):0;
+ $("rPct").textContent="That is "+pct.toFixed(1)+"% of the payment. Move "+fmt(total)+" to a separate tax account as soon as you are paid.";
+}
+function setToggle(yesId,noId,val){$(yesId).setAttribute("aria-pressed",val?"true":"false");$(noId).setAttribute("aria-pressed",val?"false":"true");}
+$("gstYes").addEventListener("click",function(){gst=true;setToggle("gstYes","gstNo",true);calc();});
+$("gstNo").addEventListener("click",function(){gst=false;setToggle("gstYes","gstNo",false);calc();});
+$("slYes").addEventListener("click",function(){sl=true;setToggle("slYes","slNo",true);calc();});
+$("slNo").addEventListener("click",function(){sl=false;setToggle("slYes","slNo",false);calc();});
+["invoice","annual","expenses"].forEach(function(id){$(id).addEventListener("input",calc);});
+$("reset").addEventListener("click",function(){
+ $("invoice").value=1150;$("annual").value=60000;$("expenses").value=20;
+ gst=true;sl=false;setToggle("gstYes","gstNo",true);setToggle("slYes","slNo",false);calc();
+});
+var toggle=document.querySelector(".mobile-toggle"),nav=document.querySelector(".main-nav");
+if(toggle&&nav){toggle.addEventListener("click",function(){var open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",open?"true":"false");});}
+calc();
+})();
+</script>
+</body>
+</html>
