@@ -40,6 +40,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- Hourly to Salary Calculator NZ (Free Tools) -->
+  <url>
+    <loc>https://websol.nz/hourly-to-salary-calculator-nz</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Web Development Projects -->
   <url>
     <loc>https://websol.nz/web-development-projects</loc>
