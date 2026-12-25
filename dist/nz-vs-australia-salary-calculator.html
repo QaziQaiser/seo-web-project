@@ -81,6 +81,23 @@
 <li><a href="index.html" class="nav-link">Home</a></li>
 <li><a href="web-development-projects.html" class="nav-link">Web Development Projects</a></li>
 <li><a href="local-seo-services-new-zealand.html" class="nav-link">SEO Services</a></li>
+          <li class="nav-item-dropdown">
+            <a href="/#free-tools-nz" class="nav-link dropdown-toggle" aria-haspopup="true">Free Tools NZ <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+            <ul class="dropdown-menu">
+            <li><a href="/gst-calculator-nz" class="dropdown-item">GST Calculator NZ</a></li>
+            <li><a href="/reverse-gst-calculator-nz" class="dropdown-item">Reverse GST Calculator NZ</a></li>
+            <li><a href="/contractor-tax-set-aside-calculator-nz" class="dropdown-item">Contractor Tax Set-Aside</a></li>
+            <li><a href="/final-pay-calculator-nz" class="dropdown-item">Final Pay</a></li>
+            <li><a href="/hourly-to-salary-calculator-nz" class="dropdown-item">Hourly to Salary</a></li>
+            <li><a href="/second-job-tax-code-calculator-nz" class="dropdown-item">Second Job Tax Code</a></li>
+            <li><a href="/bonus-tax-calculator-nz" class="dropdown-item">Bonus Tax</a></li>
+            <li><a href="/casual-holiday-pay-calculator-nz" class="dropdown-item">Casual Holiday Pay</a></li>
+            <li><a href="/gst-registration-threshold-checker-nz" class="dropdown-item">GST Registration Threshold</a></li>
+            <li><a href="/nz-vs-australia-salary-calculator" class="dropdown-item">NZ vs Australia Salary</a></li>
+            <li><a href="/student-loan-repayment-calculator-nz" class="dropdown-item">Student Loan Repayment</a></li>
+            <li><a href="/invoice-generator-nz" class="dropdown-item">Invoice Generator</a></li>
+            </ul>
+          </li>
 <li><a href="about.html" class="nav-link">About</a></li>
 <li><a href="contact.html" class="nav-link">Contact Us</a></li>
 </ul></nav>
@@ -245,19 +262,21 @@
 <li><a href="local-seo-services-new-zealand.html">SEO Services</a></li>
 <li><a href="local-seo-services-new-zealand.html#local-seo">Local SEO</a></li>
 </ul></div>
-<div class="footer-col"><h4>Free Tools</h4><ul class="footer-links">
-<li><a href="index.html#estimator">Website Cost Calculator NZ</a></li>
-<li><a href="/gst-calculator-nz">GST Calculator NZ</a></li>
-<li><a href="/reverse-gst-calculator-nz">Reverse GST Calculator NZ</a></li>
-<li><a href="/gst-registration-threshold-checker-nz">GST Registration Threshold Checker NZ</a></li>
-<li><a href="/contractor-tax-set-aside-calculator-nz">Contractor Tax Set-Aside Calculator NZ</a></li>
-<li><a href="/final-pay-calculator-nz">Final Pay Calculator NZ</a></li>
-<li><a href="/hourly-to-salary-calculator-nz">Hourly to Salary Calculator NZ</a></li>
-<li><a href="/second-job-tax-code-calculator-nz">Second Job Tax Code Calculator NZ</a></li>
-<li><a href="/bonus-tax-calculator-nz">Bonus Tax Calculator NZ</a></li>
-<li><a href="/casual-holiday-pay-calculator-nz">Casual Holiday Pay Calculator NZ</a></li>
-<li><a href="/nz-vs-australia-salary-calculator">NZ vs Australia Salary Calculator</a></li>
-</ul></div>
+<div class="footer-col"><h4>Free Tools NZ</h4>
+          <ul class="footer-links">
+            <li><a href="/gst-calculator-nz">GST Calculator NZ</a></li>
+            <li><a href="/reverse-gst-calculator-nz">Reverse GST Calculator NZ</a></li>
+            <li><a href="/contractor-tax-set-aside-calculator-nz">Contractor Tax Set-Aside</a></li>
+            <li><a href="/final-pay-calculator-nz">Final Pay</a></li>
+            <li><a href="/hourly-to-salary-calculator-nz">Hourly to Salary</a></li>
+            <li><a href="/second-job-tax-code-calculator-nz">Second Job Tax Code</a></li>
+            <li><a href="/bonus-tax-calculator-nz">Bonus Tax</a></li>
+            <li><a href="/casual-holiday-pay-calculator-nz">Casual Holiday Pay</a></li>
+            <li><a href="/gst-registration-threshold-checker-nz">GST Registration Threshold</a></li>
+            <li><a href="/nz-vs-australia-salary-calculator">NZ vs Australia Salary</a></li>
+            <li><a href="/student-loan-repayment-calculator-nz">Student Loan Repayment</a></li>
+            <li><a href="/invoice-generator-nz">Invoice Generator</a></li>
+          </ul></div>
 <div class="footer-col"><h4>Company</h4><ul class="footer-links">
 <li><a href="index.html">Home</a></li>
 <li><a href="about.html">About Us</a></li>
@@ -323,6 +342,9 @@ $("superTop").addEventListener("click",function(){setSuper(false)});
 $("reset").addEventListener("click",function(){$("nzSalary").value="90000";$("auSalary").value="100000";$("fx").value="1.2096";$("kiwi").value="3.5";loan=false;superIncl=false;$("loanYes").setAttribute("aria-pressed","false");$("loanNo").setAttribute("aria-pressed","true");$("superIncl").setAttribute("aria-pressed","false");$("superTop").setAttribute("aria-pressed","true");calc();});
 calc();
 })();
+</script>
+<script>
+(function(){var t=document.querySelector('.mobile-toggle'),n=document.querySelector('.main-nav');if(t&&n){t.addEventListener('click',function(){var o=n.classList.toggle('open');t.classList.toggle('active');t.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';});n.addEventListener('click',function(e){var d=e.target.closest('.dropdown-toggle');if(d&&window.innerWidth<=900){e.preventDefault();d.parentElement.classList.toggle('open');return;}if(e.target.closest('a')){n.classList.remove('open');t.classList.remove('active');document.body.style.overflow='';}});}})();
 </script>
 </body>
 </html>
