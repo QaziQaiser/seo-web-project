@@ -3313,3 +3313,15 @@ details.faq-item summary::-webkit-details-marker {
   color: #ffffff;
   font-weight: 600;
 }
+
+
+/* Free Tools NZ header dropdown + homepage section (25 Dec 2026) */
+.dropdown-menu { max-height: calc(100vh - 130px); overflow-y: auto; }
+.footer-grid { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.free-tools-intro { max-width: 720px; margin: 12px 0 28px; color: var(--slate-600); }
+.free-tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+.free-tool-card { display: block; background: #ffffff; border: 1px solid var(--border-color); border-radius: 14px; padding: 20px; text-decoration: none; transition: all 0.18s ease; }
+.free-tool-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(11, 19, 43, 0.10); border-color: var(--primary); }
+.free-tool-card h3 { font-size: 1.05rem; margin: 0 0 8px; color: var(--slate-900); }
+.free-tool-card p { font-size: 0.925rem; color: var(--slate-600); margin: 0 0 12px; line-height: 1.55; }
+.free-tool-cta { font-size: 0.9rem; font-weight: 700; color: var(--primary); }
