@@ -123,7 +123,7 @@
   <!-- About Us -->
   <url>
     <loc>https://websol.nz/about</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -131,41 +131,8 @@
   <!-- Contact Us -->
   <url>
     <loc>https://websol.nz/contact</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-  <!-- Official Blog Subdomain -->
-  <url>
-    <loc>https://blogs.websol.nz/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Legal: Privacy Policy -->
-  <url>
-    <loc>https://websol.nz/privacy-policy.html</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <!-- Legal: Terms of Service -->
-  <url>
-    <loc>https://websol.nz/terms-of-service.html</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <!-- Legal: Disclaimer -->
-  <url>
-    <loc>https://websol.nz/disclaimer.html</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
 </urlset>
