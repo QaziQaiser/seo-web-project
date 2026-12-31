@@ -3367,3 +3367,6 @@ details.faq-item summary::-webkit-details-marker {
   .nav-link { font-size: 1.2rem; width: 100%; display: block; }
   .nav-link.dropdown-toggle { display: flex; }
 }
+
+/* CTA clip fix 31 Dec */
+.header-container, .nav-container { max-width: 1400px; padding-left: 24px; padding-right: 24px; box-sizing: border-box; }
