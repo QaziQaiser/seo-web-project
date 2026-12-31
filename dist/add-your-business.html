@@ -37,7 +37,7 @@
 .price-card li:before{content:"✓";position:absolute;left:0;color:var(--primary,#2563eb);font-weight:800}
 .faq-item{background:#fff;border:1.5px solid var(--border-color,#e2e8f0);border-radius:14px;padding:20px 24px;margin:12px 0}
 .faq-item h3{margin:0 0 8px;font-size:1.05rem}
-</style>
+.price-card{position:relative;cursor:pointer;transition:transform .15s,box-shadow .15s}.price-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(37,99,235,.18)}.price-card a.dir-btn:after{content:"";position:absolute;inset:0}</style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://websol.nz/"}, {"@type": "ListItem", "position": 2, "name": "NZ Business Directory", "item": "https://websol.nz/nz-business-directory"}, {"@type": "ListItem", "position": 3, "name": "Add Your Business", "item": "https://websol.nz/add-your-business"}]}]}</script>
 </head><body>
   <div class="top-bar"><div class="container top-bar-inner">
@@ -83,14 +83,73 @@
  <section class="section"><div class="container">
   <h2>Choose your listing plan</h2><div class="price-grid"><div class="price-card"><span class="badge">Basic</span>
         <div class="price-amt">NZ$5</div><p>one-off, in New Zealand dollars</p><ul><li>Business name, category and city listing</li><li>Address and phone number shown</li><li>Listed in your city + category page</li><li>One-off payment — no monthly fees</li></ul>
-        <a class="dir-btn solid" href="mailto:mwaqar1u1d@gmail.com?subject=Directory%20listing%20%E2%80%94%20Basic%20plan%20%28NZ%245%29&body=Business%20name%3A%0ACategory%3A%0ACity%3A%0APhone%3A%0AWebsite%3A%0AAddress%3A%0AOpening%20hours%3A%0ADescription%3A%0AChosen%20plan%3A%20Basic%20%28NZ%245%29%0A">List with Basic</a></div><div class="price-card featured"><span class="badge">Standard</span>
+        <a class="dir-btn solid" href="/add-your-business?plan=basic#listing-form">List with Basic</a></div><div class="price-card featured"><span class="badge">Standard</span>
         <div class="price-amt">NZ$10</div><p>one-off, in New Zealand dollars</p><ul><li>Everything in Basic</li><li>Clickable website link</li><li>Business description (up to 60 words)</li><li>Opening hours shown</li><li>One-off payment — no monthly fees</li></ul>
-        <a class="dir-btn solid" href="mailto:mwaqar1u1d@gmail.com?subject=Directory%20listing%20%E2%80%94%20Standard%20plan%20%28NZ%2410%29&body=Business%20name%3A%0ACategory%3A%0ACity%3A%0APhone%3A%0AWebsite%3A%0AAddress%3A%0AOpening%20hours%3A%0ADescription%3A%0AChosen%20plan%3A%20Standard%20%28NZ%2410%29%0A">List with Standard</a></div><div class="price-card"><span class="badge">Advanced</span>
+        <a class="dir-btn solid" href="/add-your-business?plan=standard#listing-form">List with Standard</a></div><div class="price-card"><span class="badge">Advanced</span>
         <div class="price-amt">NZ$20</div><p>one-off, in New Zealand dollars</p><ul><li>Everything in Standard</li><li>Featured placement at the top of your category page</li><li>Logo and photos on your listing</li><li>Priority approval and updates</li><li>One-off payment — no monthly fees</li></ul>
-        <a class="dir-btn solid" href="mailto:mwaqar1u1d@gmail.com?subject=Directory%20listing%20%E2%80%94%20Advanced%20plan%20%28NZ%2420%29&body=Business%20name%3A%0ACategory%3A%0ACity%3A%0APhone%3A%0AWebsite%3A%0AAddress%3A%0AOpening%20hours%3A%0ADescription%3A%0AChosen%20plan%3A%20Advanced%20%28NZ%2420%29%0A">List with Advanced</a></div></div>
+        <a class="dir-btn solid" href="/add-your-business?plan=advanced#listing-form">List with Advanced</a></div></div>
+  
+  <h2 id="listing-form">Add your business details</h2>
+  <p>Fill in your details below — it takes 2 minutes. At the end you will get a WhatsApp button with everything pre-filled.</p>
+  <form id="bizForm" novalidate style="background:#fff;border:1.5px solid var(--border-color,#e2e8f0);border-radius:20px;padding:28px;box-shadow:0 4px 18px rgba(15,23,42,.06);max-width:720px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+      <label>Listing plan *<br><select id="f_plan" required style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem">
+        <option value="basic">Basic — NZ$5 one-off</option>
+        <option value="standard">Standard — NZ$10 one-off</option>
+        <option value="advanced">Advanced — NZ$20 one-off</option></select></label>
+      <label>Business name *<br><input id="f_name" required placeholder="e.g. Smith Plumbing Ltd" style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box"></label>
+      <label>Category *<br><select id="f_category" required style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem">
+        <option value="">Choose category…</option><option>Dentists</option><option>Plumbers</option><option>Electricians</option><option>Builders</option><option>Cafes</option><option>Hair Salons</option><option>Real Estate</option><option>Lawyers</option><option>Other</option></select></label>
+      <label>City *<br><select id="f_city" required style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem">
+        <option value="">Choose city…</option><option>Auckland</option><option>Hamilton</option><option>Wellington</option><option>Christchurch</option><option>Tauranga</option><option>Other NZ city</option></select></label>
+      <label>Phone *<br><input id="f_phone" required type="tel" placeholder="e.g. 021 123 4567" style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box"></label>
+      <label>Website<br><input id="f_website" type="url" placeholder="https://yourbusiness.co.nz" style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box"></label>
+      <label>Address<br><input id="f_address" placeholder="Street, suburb, postcode" style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box"></label>
+      <label>Opening hours<br><input id="f_hours" placeholder="e.g. Mon–Fri 8am–5pm" style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box"></label>
+      <label>Your name (contact)<br><input id="f_contact" placeholder="Your full name" style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box"></label>
+    </div>
+    <label style="display:block;margin-top:16px">Business description<br><textarea id="f_desc" rows="4" placeholder="What does your business do? (Standard/Advanced listings)" style="width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box"></textarea></label>
+    <p id="formError" style="color:#dc2626;font-weight:600;display:none"></p>
+    <button type="submit" class="dir-btn solid" style="border:0;cursor:pointer;font-size:1.05rem;padding:14px 28px;margin-top:8px">Continue — Get My Listing Live</button>
+    <p style="color:#64748b;font-size:.92rem">Prefer email? Send your details to <a href="mailto:mwaqar1u1d@gmail.com">mwaqar1u1d@gmail.com</a>. Every listing is checked before it goes live.</p>
+  </form>
+  <div id="successPanel" style="display:none;background:#f0fdf4;border:2px solid #25d366;border-radius:20px;padding:28px;max-width:720px;margin-top:24px">
+    <h3 style="margin-top:0">✅ Almost done — one last step!</h3>
+    <p id="summaryText" style="white-space:pre-line;background:#fff;border-radius:12px;padding:16px"></p>
+    <p style="font-size:1.15rem;font-weight:700">Message us on WhatsApp to get your listing live: +92349098917</p>
+    <p>Listing live karwane ke liye WhatsApp par message karein: <strong>+92349098917</strong></p>
+    <a id="waSend" href="#" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;font-weight:800;font-size:1.1rem;padding:16px 30px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(37,211,102,.4)">💬 Send on WhatsApp — +92349098917</a>
+    <p style="color:#64748b">Tap the button and your details will be pre-filled in WhatsApp — just press send. We reply with payment details, check your listing, and put it live.</p>
+  </div>
+  <script>
+  (function(){
+    var prices={basic:'Basic (NZ$5)',standard:'Standard (NZ$10)',advanced:'Advanced (NZ$20)'};
+    var q=new URLSearchParams(location.search).get('plan');
+    if(q&&prices[q])document.getElementById('f_plan').value=q;
+    document.getElementById('bizForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      var v=function(id){return document.getElementById(id).value.trim()};
+      var plan=v('f_plan'),name=v('f_name'),cat=v('f_category'),city=v('f_city'),phone=v('f_phone');
+      var err=document.getElementById('formError');
+      if(!name||!cat||!city||!phone){err.textContent='Please fill in: business name, category, city and phone.';err.style.display='block';return;}
+      err.style.display='none';
+      var lines=['Hi, I want to list my business in the NZ Business Directory.','Plan: '+prices[plan],'Business name: '+name,'Category: '+cat,'City: '+city,'Phone: '+phone];
+      if(v('f_website'))lines.push('Website: '+v('f_website'));
+      if(v('f_address'))lines.push('Address: '+v('f_address'));
+      if(v('f_hours'))lines.push('Opening hours: '+v('f_hours'));
+      if(v('f_contact'))lines.push('Contact name: '+v('f_contact'));
+      if(v('f_desc'))lines.push('Description: '+v('f_desc'));
+      var msg=lines.join('\n');
+      document.getElementById('summaryText').textContent=msg;
+      document.getElementById('waSend').href='https://wa.me/92349098917?text='+encodeURIComponent(msg);
+      var p=document.getElementById('successPanel');p.style.display='block';p.scrollIntoView({behavior:'smooth'});
+    });
+  })();
+  </script>
+
   <h2>How to list your business (2 minutes)</h2>
   <ol>
-   <li><strong>Email us</strong> at <a href="mailto:mwaqar1u1d@gmail.com?subject=Directory%20listing%20%E2%80%94%20my%20business&body=Business%20name%3A%0ACategory%20%28dentist%20/%20plumber%20/%20electrician%20/%20builder%20/%20cafe%20/%20hair%20salon%20/%20real%20estate%20/%20lawyer%20/%20other%29%3A%0ACity%3A%0APhone%3A%0AWebsite%3A%0AAddress%3A%0AOpening%20hours%3A%0ADescription%20%28Standard/Advanced%29%3A%0AChosen%20plan%20%28Basic%20NZ%245%20/%20Standard%20NZ%2410%20/%20Advanced%20NZ%2420%29%3A%0A">mwaqar1u1d@gmail.com</a> — tap the address and a template opens in your email app.</li>
+   <li><strong>Fill in the form above</strong> and send it to us on WhatsApp (+92349098917), or <strong>email us</strong> at <a href="mailto:mwaqar1u1d@gmail.com?subject=Directory%20listing%20%E2%80%94%20my%20business&body=Business%20name%3A%0ACategory%20%28dentist%20/%20plumber%20/%20electrician%20/%20builder%20/%20cafe%20/%20hair%20salon%20/%20real%20estate%20/%20lawyer%20/%20other%29%3A%0ACity%3A%0APhone%3A%0AWebsite%3A%0AAddress%3A%0AOpening%20hours%3A%0ADescription%20%28Standard/Advanced%29%3A%0AChosen%20plan%20%28Basic%20NZ%245%20/%20Standard%20NZ%2410%20/%20Advanced%20NZ%2420%29%3A%0A">mwaqar1u1d@gmail.com</a> — tap the address and a template opens in your email app.</li>
    <li><strong>Include:</strong> business name, category, city, phone, website, address, opening hours, a short description (Standard/Advanced) and your chosen plan.</li>
    <li><strong>We check and reply</strong> with payment details. Nothing goes live until your listing is approved — this keeps the directory free of spam and fake businesses.</li>
    <li><strong>Your listing goes live</strong> on your city + category page, e.g. <a href="/plumbers-hamilton">Plumbers in Hamilton</a>, and we send you the link.</li>
@@ -112,4 +171,4 @@
       </div></div>
   </div></footer>
   <script src="assets/js/main.js"></script>
-</body></html>
+<a href="https://wa.me/92349098917?text=Hi%2C%20I%20want%20to%20list%20my%20business%20in%20the%20NZ%20Business%20Directory" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="position:fixed;right:18px;bottom:18px;z-index:999;background:#25d366;color:#fff;font-weight:700;padding:14px 20px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);text-decoration:none;font-size:15px">💬 WhatsApp</a></body></html>
